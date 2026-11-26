@@ -231,50 +231,61 @@ export async function postChallengeMilestones(): Promise<void> {
   const challengeFiles = loadChallengeFiles()
   let anyPosted = false
 
+  // One unreachable channel (e.g. a challenge still pointing at a channel the
+  // bot can no longer post in) must not block the milestones of the others.
+  const failures: string[] = []
   for (const meta of challenges) {
-    if (needsReminder(meta, remindedSlugs, nowSeconds)) {
-      const file = matchChallengeFile(meta, challengeFiles)
-      let qualifiedCount: number | null = null
-      if (file) {
-        qualifiedCount = qualifyingUsernames(file).length
-      } else {
-        console.log(
-          `ℹ️ No local data file matched "${meta.name}" (${meta.slug}) — posting the 24h reminder without a qualified-member count.`
-        )
-      }
-
-      await createMessage(pickCongratsChannel(meta, meta.channel_id), {
-        content: build24hReminderMessage(meta.name, qualifiedCount),
-        flags: 4,
-      })
-      await createMessage(logChannelId, { content: serializeReminder24({ slug: meta.slug, ts: nowSeconds }) })
-      anyPosted = true
-      console.log(`⏰ Posted 24h reminder for "${meta.name}" (${meta.slug}).`)
-    }
-
-    if (needsEndedNotice(meta, endedSlugs, nowSeconds)) {
-      await createMessage(pickCongratsChannel(meta, meta.channel_id), { content: buildEndedMessage(meta.name), flags: 4 })
-      await createMessage(logChannelId, { content: serializeEnded({ slug: meta.slug, ts: nowSeconds }) })
-      // Best-effort admin nudge AFTER the ENDED marker — the notice itself
-      // must never be blocked (or duplicated on retry) because the admin
-      // channel was unreachable. A missing data file counts as not-final
-      // (see buildEndedAdminNudge).
-      try {
+    try {
+      if (needsReminder(meta, remindedSlugs, nowSeconds)) {
         const file = matchChallengeFile(meta, challengeFiles)
-        await createMessage(getAdminChannelId(), {
-          content: buildEndedAdminNudge(meta.name, file, nowSeconds),
+        let qualifiedCount: number | null = null
+        if (file) {
+          qualifiedCount = qualifyingUsernames(file).length
+        } else {
+          console.log(
+            `ℹ️ No local data file matched "${meta.name}" (${meta.slug}) — posting the 24h reminder without a qualified-member count.`
+          )
+        }
+
+        await createMessage(pickCongratsChannel(meta, meta.channel_id), {
+          content: build24hReminderMessage(meta.name, qualifiedCount),
           flags: 4,
         })
-      } catch (err) {
-        console.error(`⚠️ Failed to post the challenge-over admin nudge for "${meta.slug}":`, err)
+        await createMessage(logChannelId, { content: serializeReminder24({ slug: meta.slug, ts: nowSeconds }) })
+        anyPosted = true
+        console.log(`⏰ Posted 24h reminder for "${meta.name}" (${meta.slug}).`)
       }
-      anyPosted = true
-      console.log(`🏁 Posted "challenge over" notice for "${meta.name}" (${meta.slug}).`)
+
+      if (needsEndedNotice(meta, endedSlugs, nowSeconds)) {
+        await createMessage(pickCongratsChannel(meta, meta.channel_id), { content: buildEndedMessage(meta.name), flags: 4 })
+        await createMessage(logChannelId, { content: serializeEnded({ slug: meta.slug, ts: nowSeconds }) })
+        // Best-effort admin nudge AFTER the ENDED marker — the notice itself
+        // must never be blocked (or duplicated on retry) because the admin
+        // channel was unreachable. A missing data file counts as not-final
+        // (see buildEndedAdminNudge).
+        try {
+          const file = matchChallengeFile(meta, challengeFiles)
+          await createMessage(getAdminChannelId(), {
+            content: buildEndedAdminNudge(meta.name, file, nowSeconds),
+            flags: 4,
+          })
+        } catch (err) {
+          console.error(`⚠️ Failed to post the challenge-over admin nudge for "${meta.slug}":`, err)
+        }
+        anyPosted = true
+        console.log(`🏁 Posted "challenge over" notice for "${meta.name}" (${meta.slug}).`)
+      }
+    } catch (err) {
+      console.error(`❌ Failed to post milestones for "${meta.name}" (${meta.slug}):`, err)
+      failures.push(meta.slug)
     }
   }
 
-  if (!anyPosted) {
+  if (!anyPosted && failures.length === 0) {
     console.log('✅ No milestones to post.')
+  }
+  if (failures.length > 0) {
+    throw new Error(`Milestones failed for: ${failures.join(', ')}`)
   }
 }
 
