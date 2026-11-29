@@ -5,7 +5,7 @@
   "winType": "completion",
   "startTimestamp": 1793491200,
   "totalAchievements": 42,
-  "generatedAt": 1795975083091,
+  "generatedAt": 1795989481265,
   "challengeOver": false,
   "winnerUsername": "Tucs",
   "participants": [
@@ -3685,14 +3685,14 @@
       "review_timestamp": null,
       "review_recommendationid": null,
       "review_url": null,
-      "playtime_total_minutes": 1694,
-      "playtime_2weeks_minutes": 226,
+      "playtime_total_minutes": 1810,
+      "playtime_2weeks_minutes": 342,
       "baseline_playtime_minutes": 0,
-      "playtime_challenge_minutes": 1694,
+      "playtime_challenge_minutes": 1810,
       "achievements_total": 42,
-      "achievements_unlocked_total": 34,
+      "achievements_unlocked_total": 37,
       "achievements_before_challenge": 0,
-      "achievements_since_baseline": 34,
+      "achievements_since_baseline": 37,
       "challenge_achievements": [
         {
           "apiname": "RideAMount",
@@ -3888,16 +3888,33 @@
           "apiname": "PassThroughBarrier",
           "displayName": "Into the Unknown",
           "unlocktime": 1795970844
+        },
+        {
+          "apiname": "FindAllLoreLogs",
+          "displayName": "Complete Chronicles",
+          "description": "Find 15 lore logs",
+          "unlocktime": 1795983994
+        },
+        {
+          "apiname": "SaveHeera",
+          "displayName": "This Is It",
+          "unlocktime": 1795985599
+        },
+        {
+          "apiname": "ReachBeastMasteryLevel30",
+          "displayName": "The Monster",
+          "description": "Reach level 30 in one beast mastery",
+          "unlocktime": 1795985600
         }
       ],
-      "challenge_achievement_count": 34,
+      "challenge_achievement_count": 37,
       "has_started": true,
       "is_complete": false,
       "completed_at": null,
       "completed_before_start": false,
       "completed_after_deadline": false,
-      "story_unlocked": false,
-      "story_unlocktime": null,
+      "story_unlocked": true,
+      "story_unlocktime": 1795985599,
       "story_after_deadline": false,
       "win_tier": null,
       "qualified_at": null,
@@ -4445,6 +4462,124 @@
       "is_winner": false
     },
     {
+      "username": "Ignition365",
+      "sg_username": "Ignition365",
+      "steam_id": "76561197984532155",
+      "avatar_url": "https://avatars.steamstatic.com/c61c9420d2c9c4e3aba0c82dd6413083509ed3ba_medium.jpg",
+      "profile_url": "https://steamcommunity.com/profiles/76561197984532155",
+      "is_guest": false,
+      "owned": true,
+      "stats_available": true,
+      "wrote_review": false,
+      "review_voted_up": null,
+      "review_timestamp": null,
+      "review_recommendationid": null,
+      "review_url": null,
+      "playtime_total_minutes": 291,
+      "playtime_2weeks_minutes": 129,
+      "baseline_playtime_minutes": 0,
+      "playtime_challenge_minutes": 291,
+      "achievements_total": 42,
+      "achievements_unlocked_total": 14,
+      "achievements_before_challenge": 0,
+      "achievements_since_baseline": 14,
+      "challenge_achievements": [
+        {
+          "apiname": "UnlockPantelizMastery",
+          "displayName": "Master Panteliz",
+          "description": "Unlock Panteliz Beast Mastery",
+          "unlocktime": 1795280822
+        },
+        {
+          "apiname": "CompleteIntroArena",
+          "displayName": "Are you not entertained?",
+          "unlocktime": 1795280822
+        },
+        {
+          "apiname": "UnlockHoundraMastery",
+          "displayName": "Master Houndra",
+          "description": "Unlock Houndra Beast Mastery",
+          "unlocktime": 1795281192
+        },
+        {
+          "apiname": "LevelUpClassTo5",
+          "displayName": "Destined For Greatness",
+          "description": "Level up one of the four (non custom) classes up to lvl 5",
+          "unlocktime": 1795282120
+        },
+        {
+          "apiname": "RescueIra",
+          "displayName": "Ira's Hero",
+          "unlocktime": 1795282183
+        },
+        {
+          "apiname": "UnlockRokerMastery",
+          "displayName": "Master Roker",
+          "description": "Unlock Roker Beast Mastery",
+          "unlocktime": 1795282757
+        },
+        {
+          "apiname": "UnlockScaptorMastery",
+          "displayName": "Master Scaptor",
+          "description": "Unlock Scaptor Beast Mastery",
+          "unlocktime": 1795894580
+        },
+        {
+          "apiname": "EnterTheBurrow",
+          "displayName": "Reunion at The Burrow",
+          "unlocktime": 1795896158
+        },
+        {
+          "apiname": "RamEnemy",
+          "displayName": "Crushed Bones",
+          "description": "Ram an enemy",
+          "unlocktime": 1795979782
+        },
+        {
+          "apiname": "UnlockRamoxMastery",
+          "displayName": "Master Ramox",
+          "description": "Unlock Ramox Beast Mastery",
+          "unlocktime": 1795979789
+        },
+        {
+          "apiname": "Find5Perasins",
+          "displayName": "Explorer",
+          "description": "Find 5 perasins",
+          "unlocktime": 1795980135
+        },
+        {
+          "apiname": "ExploreObservatory",
+          "displayName": "Digging Up the Past",
+          "unlocktime": 1795980197
+        },
+        {
+          "apiname": "ReachHumanLevel10",
+          "displayName": "Novice",
+          "description": "Reach human level 10",
+          "unlocktime": 1795980198
+        },
+        {
+          "apiname": "SeeAashaFromAatma",
+          "displayName": "Aasha Awaits",
+          "unlocktime": 1795988328
+        }
+      ],
+      "challenge_achievement_count": 14,
+      "has_started": true,
+      "is_complete": false,
+      "completed_at": null,
+      "completed_before_start": false,
+      "completed_after_deadline": false,
+      "story_unlocked": false,
+      "story_unlocktime": null,
+      "story_after_deadline": false,
+      "win_tier": null,
+      "qualified_at": null,
+      "meets_playtime": true,
+      "meets_review": false,
+      "is_winner": false
+    },
+    {
       "username": "Lontaz",
       "sg_username": "Lontaz",
       "steam_id": "76561198042896883",
@@ -4530,90 +4665,6 @@
       "is_winner": false
     },
     {
-      "username": "Ignition365",
-      "sg_username": "Ignition365",
-      "steam_id": "76561197984532155",
-      "avatar_url": "https://avatars.steamstatic.com/c61c9420d2c9c4e3aba0c82dd6413083509ed3ba_medium.jpg",
-      "profile_url": "https://steamcommunity.com/profiles/76561197984532155",
-      "is_guest": false,
-      "owned": true,
-      "stats_available": true,
-      "wrote_review": false,
-      "review_voted_up": null,
-      "review_timestamp": null,
-      "review_recommendationid": null,
-      "review_url": null,
-      "playtime_total_minutes": 251,
-      "playtime_2weeks_minutes": 89,
-      "baseline_playtime_minutes": 0,
-      "playtime_challenge_minutes": 251,
-      "achievements_total": 42,
-      "achievements_unlocked_total": 8,
-      "achievements_before_challenge": 0,
-      "achievements_since_baseline": 8,
-      "challenge_achievements": [
-        {
-          "apiname": "UnlockPantelizMastery",
-          "displayName": "Master Panteliz",
-          "description": "Unlock Panteliz Beast Mastery",
-          "unlocktime": 1795280822
-        },
-        {
-          "apiname": "CompleteIntroArena",
-          "displayName": "Are you not entertained?",
-          "unlocktime": 1795280822
-        },
-        {
-          "apiname": "UnlockHoundraMastery",
-          "displayName": "Master Houndra",
-          "description": "Unlock Houndra Beast Mastery",
-          "unlocktime": 1795281192
-        },
-        {
-          "apiname": "LevelUpClassTo5",
-          "displayName": "Destined For Greatness",
-          "description": "Level up one of the four (non custom) classes up to lvl 5",
-          "unlocktime": 1795282120
-        },
-        {
-          "apiname": "RescueIra",
-          "displayName": "Ira's Hero",
-          "unlocktime": 1795282183
-        },
-        {
-          "apiname": "UnlockRokerMastery",
-          "displayName": "Master Roker",
-          "description": "Unlock Roker Beast Mastery",
-          "unlocktime": 1795282757
-        },
-        {
-          "apiname": "UnlockScaptorMastery",
-          "displayName": "Master Scaptor",
-          "description": "Unlock Scaptor Beast Mastery",
-          "unlocktime": 1795894580
-        },
-        {
-          "apiname": "EnterTheBurrow",
-          "displayName": "Reunion at The Burrow",
-          "unlocktime": 1795896158
-        }
-      ],
-      "challenge_achievement_count": 8,
-      "has_started": true,
-      "is_complete": false,
-      "completed_at": null,
-      "completed_before_start": false,
-      "completed_after_deadline": false,
-      "story_unlocked": false,
-      "story_unlocktime": null,
-      "story_after_deadline": false,
-      "win_tier": null,
-      "qualified_at": null,
-      "meets_playtime": true,
-      "meets_review": false,
-      "is_winner": false
-    },
-    {
       "username": "Bainsol",
       "sg_username": "Bainsol",
       "steam_id": "76561198055181554",
@@ -4628,7 +4679,7 @@
       "review_recommendationid": null,
       "review_url": null,
       "playtime_total_minutes": 544,
-      "playtime_2weeks_minutes": 448,
+      "playtime_2weeks_minutes": 208,
       "baseline_playtime_minutes": 0,
       "playtime_challenge_minutes": 544,
       "achievements_total": 42,
