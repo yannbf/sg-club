@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T08:56:38.876Z",
+  "last_updated": "2026-11-29T10:47:46.342Z",
   "games": {
     "223810": {
       "marker": {
@@ -258,10 +258,18 @@
       "checked_at": "2026-10-11T13:14:58.144Z"
     },
     "457140": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:22:44.495Z"
+      "marker": {
+        "apiname": "WINCONDITION_LEAVE",
+        "name": "The Great Escape",
+        "description": "Ensure your colony's legacy by fulfilling the requirements of the Escape Imperative.",
+        "global_percent": 1.6,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 1
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 5,
+      "checked_at": "2026-11-29T10:46:52.168Z"
     },
     "462770": {
       "marker": {
@@ -325,10 +333,18 @@
       "checked_at": "2026-08-24T20:08:49.353Z"
     },
     "481510": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-17T18:40:41.034Z"
+      "marker": {
+        "apiname": "At The End Of Everything",
+        "name": "At The End Of Everything",
+        "description": "Well, that was weird.",
+        "global_percent": 39.5,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 15
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 6,
+      "checked_at": "2026-11-29T10:47:16.411Z"
     },
     "485510": {
       "marker": {
@@ -529,10 +545,18 @@
       "checked_at": "2026-08-25T11:10:08.956Z"
     },
     "588650": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:25:17.564Z"
+      "marker": {
+        "apiname": "BIOME_REACHED_CEMETERY",
+        "name": "The dead center of the island...",
+        "description": "Reach the Graveyard for the first time.",
+        "global_percent": 32,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 8
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 15,
+      "checked_at": "2026-11-29T10:47:06.036Z"
     },
     "589360": {
       "marker": {
@@ -1514,10 +1538,18 @@
       "checked_at": "2026-11-04T17:22:34.496Z"
     },
     "1113560": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-11T17:13:43.157Z"
+      "marker": {
+        "apiname": "ACHIEVEMENT_0230",
+        "name": "e8 a8 98 e6 86 b6 e3 82 b5 e3 83 bc e3 83 90 e3 83 bc",
+        "description": "e3 83 92 e3 82 ab e3 83 aa e3 82 ac e3 83 9f e3 82 a8 e3 83 ab",
+        "global_percent": 18.9,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 24
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 13,
+      "checked_at": "2026-11-29T10:47:09.513Z"
     },
     "1121640": {
       "marker": null,
@@ -2221,10 +2253,18 @@
       "checked_at": "2026-09-14T15:56:32.354Z"
     },
     "1295510": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-15T02:59:02.752Z"
+      "marker": {
+        "apiname": "ACH_TROPHY_31",
+        "name": "Echoes of an Elusive Age",
+        "description": "Awarded for solving the myriad mysteries of Erdrea.",
+        "global_percent": 24.1,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 32
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 31,
+      "checked_at": "2026-11-29T10:46:55.608Z"
     },
     "1297330": {
       "marker": null,
@@ -3217,10 +3257,18 @@
       "checked_at": "2026-08-24T20:10:33.286Z"
     },
     "1621690": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:24:45.047Z"
+      "marker": {
+        "apiname": "DefeatRaAkar",
+        "name": "Just Deserts",
+        "description": "Defeated Ra-Akar the Sand Titan",
+        "global_percent": 25.3,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 11
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 10,
+      "checked_at": "2026-11-29T10:47:23.398Z"
     },
     "1622910": {
       "marker": {
@@ -4136,10 +4184,18 @@
       "checked_at": "2026-11-04T17:24:10.985Z"
     },
     "1898290": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:22:40.738Z"
+      "marker": {
+        "apiname": "CaribbeanFinished",
+        "name": "Timbers, shivered",
+        "description": "Collect the Happiness Crystal from the Caribbean world.",
+        "global_percent": 9.5,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 5
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 5,
+      "checked_at": "2026-11-29T10:46:48.739Z"
     },
     "1903340": {
       "marker": {
@@ -4842,10 +4898,18 @@
       "checked_at": "2026-11-15T02:59:06.100Z"
     },
     "2124490": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-10T08:30:39.484Z"
+      "marker": {
+        "apiname": "DefeatBossMary",
+        "name": "That Part of Me",
+        "description": "Defeat Her.",
+        "global_percent": 41.5,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 22
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 16,
+      "checked_at": "2026-11-29T10:47:12.925Z"
     },
     "2128480": {
       "marker": null,
@@ -6094,10 +6158,18 @@
       "checked_at": "2026-11-13T06:39:00.652Z"
     },
     "2744010": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:25:31.211Z"
+      "marker": {
+        "apiname": "ACHIEVEMENT_LEVEL_11",
+        "name": "Happy Ysyakh!",
+        "description": "Finish chapter 11",
+        "global_percent": 23.6,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 11
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 11,
+      "checked_at": "2026-11-29T10:46:45.162Z"
     },
     "2747770": {
       "marker": null,
@@ -6118,10 +6190,18 @@
       "checked_at": "2026-11-04T17:22:01.204Z"
     },
     "2754380": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-26T03:02:28.286Z"
+      "marker": {
+        "apiname": "FINISHED_RTM",
+        "name": "The Big Reveal",
+        "description": "Finished Roottreemania",
+        "global_percent": 26.8,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 12
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 9,
+      "checked_at": "2026-11-29T10:46:59.291Z"
     },
     "2754530": {
       "marker": {
@@ -6408,10 +6488,18 @@
       "checked_at": "2026-08-24T20:12:00.610Z"
     },
     "2950790": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-10T08:30:40.725Z"
+      "marker": {
+        "apiname": "ACHIEVEMENT_14_CLEAR",
+        "name": "In the Dark",
+        "description": "Reap the Final Harvest.",
+        "global_percent": 9.5,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 14
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 14,
+      "checked_at": "2026-11-29T10:47:19.914Z"
     },
     "2958570": {
       "marker": null,
@@ -7020,16 +7108,17 @@
     },
     "3419520": {
       "marker": {
-        "apiname": "ACH_40",
-        "name": "Is It Over?",
-        "description": "See any ending except the true ending.",
-        "global_percent": 2,
-        "source": "heuristic",
-        "sh_achievement_id": 40
+        "apiname": "ACH_23",
+        "name": "Certified Next-Shouter",
+        "description": "Shout \"Next\" 100 times.",
+        "global_percent": 62.9,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 23
       },
       "no_marker_reason": null,
-      "story_tag_count": 0,
-      "checked_at": "2026-11-06T08:01:15.897Z"
+      "story_tag_count": 8,
+      "checked_at": "2026-11-29T10:47:02.672Z"
     },
     "3421300": {
       "marker": null,
@@ -7242,10 +7331,18 @@
       "checked_at": "2026-11-05T15:45:25.354Z"
     },
     "3669870": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T17:25:47.584Z"
+      "marker": {
+        "apiname": "NEW_ACHIEVEMENT_1_25",
+        "name": "Budding Analyst",
+        "description": "Help Pope finish her research. ",
+        "global_percent": 34.8,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 26
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 9,
+      "checked_at": "2026-11-29T10:46:41.716Z"
     },
     "3673060": {
       "marker": null,
@@ -7560,6 +7657,12 @@
       "unlock_time": 1788061578,
       "no_data_reason": null,
       "checked_at": "2026-08-30T06:41:20.004Z"
+    },
+    "76561198053065013::3669870": {
+      "beaten": true,
+      "unlock_time": 1792229576,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:25.080Z"
     },
     "76561198053065013::2503950": {
       "beaten": true,
@@ -8233,6 +8336,12 @@
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:41:47.287Z"
     },
+    "76561198113581790::2744010": {
+      "beaten": true,
+      "unlock_time": 1786401998,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:27.820Z"
+    },
     "76561198113581790::1237320": {
       "beaten": true,
       "unlock_time": 1767211802,
@@ -8521,6 +8630,12 @@
       "no_data_reason": null,
       "checked_at": "2026-11-29T08:54:28.206Z"
     },
+    "76561198041749780::1898290": {
+      "beaten": true,
+      "unlock_time": 1758811345,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:29.001Z"
+    },
     "76561198041749780::813780": {
       "beaten": false,
       "unlock_time": null,
@@ -8544,6 +8659,12 @@
       "unlock_time": 1754860472,
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:42:08.644Z"
+    },
+    "76561198041749780::457140": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:30.251Z"
     },
     "76561198041749780::1231990": {
       "beaten": true,
@@ -8652,6 +8773,12 @@
       "unlock_time": 1786867808,
       "no_data_reason": null,
       "checked_at": "2026-09-11T13:54:02.777Z"
+    },
+    "76561198054649894::1295510": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:31.474Z"
     },
     "76561198054649894::1096530": {
       "beaten": false,
@@ -8820,6 +8947,12 @@
       "unlock_time": 1751372138,
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:42:40.600Z"
+    },
+    "76561197967055456::2754380": {
+      "beaten": true,
+      "unlock_time": 1795634027,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:32.654Z"
     },
     "76561197967055456::2240080": {
       "beaten": true,
@@ -9239,7 +9372,7 @@
       "beaten": false,
       "unlock_time": null,
       "no_data_reason": null,
-      "checked_at": "2026-11-29T08:55:00.237Z"
+      "checked_at": "2026-11-29T10:47:33.919Z"
     },
     "76561198040188513::3358170": {
       "beaten": true,
@@ -9858,6 +9991,12 @@
       "unlock_time": 1759187006,
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:44:35.639Z"
+    },
+    "76561198069420656::588650": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:35.189Z"
     },
     "76561198069420656::1313140": {
       "beaten": true,
@@ -10537,6 +10676,12 @@
       "no_data_reason": null,
       "checked_at": "2026-11-29T08:55:27.188Z"
     },
+    "76561198048462370::1898290": {
+      "beaten": true,
+      "unlock_time": 1754256875,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:36.382Z"
+    },
     "76561198048462370::934700": {
       "beaten": true,
       "unlock_time": 1761435496,
@@ -11077,6 +11222,12 @@
       "no_data_reason": null,
       "checked_at": "2026-11-29T08:55:35.956Z"
     },
+    "76561198017660760::1113560": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:37.697Z"
+    },
     "76561198017660760::2378900": {
       "beaten": true,
       "unlock_time": 1785374279,
@@ -11142,6 +11293,18 @@
       "unlock_time": 1794207289,
       "no_data_reason": null,
       "checked_at": "2026-11-09T08:04:13.772Z"
+    },
+    "76561197989280149::2124490": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:38.878Z"
+    },
+    "76561197989280149::481510": {
+      "beaten": true,
+      "unlock_time": 1794892607,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:40.073Z"
     },
     "76561197989280149::1569580": {
       "beaten": true,
@@ -11286,6 +11449,12 @@
       "unlock_time": 1791061431,
       "no_data_reason": null,
       "checked_at": "2026-10-11T13:15:36.585Z"
+    },
+    "76561198070041813::2950790": {
+      "beaten": true,
+      "unlock_time": 1790426258,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:41.266Z"
     },
     "76561198070041813::2420110": {
       "beaten": true,
@@ -11653,6 +11822,12 @@
       "no_data_reason": null,
       "checked_at": "2026-09-16T14:16:44.398Z"
     },
+    "76561198089693705::1621690": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:42.494Z"
+    },
     "76561198089693705::433340": {
       "beaten": true,
       "unlock_time": 1791171220,
@@ -11826,6 +12001,12 @@
       "unlock_time": 1790173813,
       "no_data_reason": null,
       "checked_at": "2026-09-23T19:43:40.643Z"
+    },
+    "76561198049128535::3669870": {
+      "beaten": false,
+      "unlock_time": null,
+      "no_data_reason": null,
+      "checked_at": "2026-11-29T10:47:43.677Z"
     },
     "76561198049128535::3699590": {
       "beaten": true,

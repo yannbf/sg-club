@@ -179,7 +179,8 @@
     ]
   },
   "256290": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "261550": {
     "status": "no_story_tags",
@@ -465,8 +466,34 @@
     ]
   },
   "457140": {
-    "status": "no_story_tags",
-    "candidates": []
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "WINCONDITION_STAY",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ASTEROID_DESTROYED",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "WINCONDITION_LEAVE",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "WINCONDITION_GEOPLANT",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "WINCONDITION_ARTIFACTS",
+        "is_dlc": true,
+        "is_later_update": true
+      }
+    ]
   },
   "462770": {
     "status": "ok",
@@ -656,6 +683,41 @@
       },
       {
         "apiname": "TRANSCENDED",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
+  },
+  "481510": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "Act 1 Complete",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "Act 2 Complete",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "Astral Secrets",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "Act 3 Complete",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "Act 4 Complete",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "At The End Of Everything",
         "is_dlc": false,
         "is_later_update": false
       }
@@ -1432,8 +1494,84 @@
     ]
   },
   "588650": {
-    "status": "no_story_tags",
-    "candidates": []
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "BIOME_REACHED_CASTLE",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_THRONE",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "EXPLO_GETBOSSRUNE_FIRST",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "FIGHT_BEAT_KINGSHAND",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_CEMETERY",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "EXPLO_GETBOSSRUNE_SECOND",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_CAVERN",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_GIANT",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "FIGHT_BEAT_GIANT",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "EXPLO_GETBOSSRUNE_THIRD",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "EXPLO_GETBOSSRUNE_FOURTH",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "EXPLO_GETBOSSRUNE_FIFTH",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_ASTROLAB",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "BIOME_REACHED_OBSERVATORY",
+        "is_dlc": true,
+        "is_later_update": true
+      },
+      {
+        "apiname": "FIGHT_BEAT_COLLECTOR",
+        "is_dlc": true,
+        "is_later_update": true
+      }
+    ]
   },
   "589360": {
     "status": "ok",
@@ -1581,7 +1719,8 @@
     ]
   },
   "606480": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "607080": {
     "status": "no_story_tags",
@@ -2842,7 +2981,8 @@
     "candidates": []
   },
   "881100": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "883070": {
     "status": "no_story_tags",
@@ -3667,6 +3807,10 @@
       }
     ]
   },
+  "1094600": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "1096530": {
     "status": "no_story_tags",
     "candidates": []
@@ -3721,6 +3865,76 @@
   "1107790": {
     "status": "no_story_tags",
     "candidates": []
+  },
+  "1113560": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ACHIEVEMENT_0010",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0020",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0100",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0030",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0040",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0060",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0070",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0190",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0200",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0050",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0220",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0210",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_0230",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
   },
   "1121640": {
     "status": "no_story_tags",
@@ -3843,6 +4057,10 @@
         "is_later_update": false
       }
     ]
+  },
+  "1139980": {
+    "status": "no_story_tags",
+    "candidates": []
   },
   "1144200": {
     "status": "no_story_tags",
@@ -4545,7 +4763,8 @@
     "candidates": []
   },
   "1229490": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "1231560": {
     "status": "no_story_tags",
@@ -4876,7 +5095,8 @@
     ]
   },
   "1240050": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "1240060": {
     "status": "no_story_tags",
@@ -5713,6 +5933,166 @@
       }
     ]
   },
+  "1295510": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ACH_TROPHY_01",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_02",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_03",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_04",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_05",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_06",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_07",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_08",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_09",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_10",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_12",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_11",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_13",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_14",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_15",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_16",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_17",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_18",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_19",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_21",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_22",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_20",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_23",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_24",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_25",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_26",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_27",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_28",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_29",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_30",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_TROPHY_31",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
+  },
   "1297330": {
     "status": "no_story_tags",
     "candidates": []
@@ -6492,7 +6872,8 @@
     "candidates": []
   },
   "1398740": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "1424600": {
     "status": "ok",
@@ -7342,13 +7723,22 @@
     "candidates": []
   },
   "1551980": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "1552550": {
+    "status": "no_story_tags",
+    "candidates": []
   },
   "1553120": {
     "status": "no_story_tags",
     "candidates": []
   },
   "1554650": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "1560160": {
     "status": "no_story_tags",
     "candidates": []
   },
@@ -8013,7 +8403,8 @@
     ]
   },
   "1620720": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "1620730": {
     "status": "ok",
@@ -8046,8 +8437,59 @@
     ]
   },
   "1621690": {
-    "status": "no_story_tags",
-    "candidates": []
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "DefeatGlurch",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatGhorm",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatMalugaz",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatAzeos",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatOmoroth",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatRaAkar",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatDruidra",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "DefeatCrydra",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "DefeatPyrdra",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "DefeatCoreCommander",
+        "is_dlc": false,
+        "is_later_update": true
+      }
+    ]
   },
   "1622910": {
     "status": "no_story_tags",
@@ -8507,7 +8949,8 @@
     ]
   },
   "1671210": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "1671720": {
     "status": "no_story_tags",
@@ -8831,6 +9274,10 @@
     "status": "no_story_tags",
     "candidates": []
   },
+  "1719770": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "1730700": {
     "status": "ok",
     "candidates": [
@@ -9151,7 +9598,15 @@
     "status": "no_story_tags",
     "candidates": []
   },
+  "1780070": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "1781010": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "1790930": {
     "status": "no_story_tags",
     "candidates": []
   },
@@ -10000,8 +10455,34 @@
     "candidates": []
   },
   "1898290": {
-    "status": "no_story_tags",
-    "candidates": []
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "JungleFinished",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DesertFinished",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "MedievalFinished",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "CityFinished",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "CaribbeanFinished",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
   },
   "1903340": {
     "status": "ok",
@@ -10835,7 +11316,8 @@
     ]
   },
   "1973310": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "1975440": {
     "status": "ok",
@@ -10999,7 +11481,8 @@
     "candidates": []
   },
   "2008920": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2014380": {
     "status": "no_story_tags",
@@ -11364,6 +11847,10 @@
   "2090390": {
     "status": "no_story_tags"
   },
+  "2095300": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "2097230": {
     "status": "ok",
     "candidates": [
@@ -11449,7 +11936,8 @@
     "candidates": []
   },
   "2101430": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "2106840": {
     "status": "no_story_tags",
@@ -11462,6 +11950,95 @@
   "2113850": {
     "status": "no_story_tags",
     "candidates": []
+  },
+  "2121510": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "2124490": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ReachSilentHill",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachWoodsideApartments",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachBlueCreekApartments",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatPyramidHead",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "MeetMaria",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachBrookhavenHospital",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatFleshLip",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "SurvivePyramidHeadChase",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachLongStaircaseEnd",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatAbstractDaddy",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "FindPyramindHeadRoom",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatEddy",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachLakeViewHotel",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ReachRoom312",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatBossMary",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "DefeatPyramidHeadTwins",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
   },
   "2128480": {
     "status": "no_story_tags",
@@ -11480,7 +12057,8 @@
     "candidates": []
   },
   "2138090": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2143290": {
     "status": "no_story_tags",
@@ -11831,6 +12409,10 @@
       }
     ]
   },
+  "2231190": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "2231450": {
     "status": "no_story_tags",
     "candidates": []
@@ -11974,6 +12556,10 @@
     "status": "no_story_tags",
     "candidates": []
   },
+  "2300340": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "2302320": {
     "status": "no_story_tags",
     "candidates": []
@@ -12078,6 +12664,10 @@
       }
     ]
   },
+  "2332260": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "2333510": {
     "status": "no_story_tags",
     "candidates": []
@@ -12087,7 +12677,8 @@
     "candidates": []
   },
   "2342950": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2346840": {
     "status": "no_story_tags",
@@ -12337,7 +12928,8 @@
     ]
   },
   "2401410": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2406370": {
     "status": "no_story_tags",
@@ -12418,7 +13010,8 @@
     "candidates": []
   },
   "2408820": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2416100": {
     "status": "no_story_tags"
@@ -12597,7 +13190,8 @@
     "candidates": []
   },
   "2425010": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "2427450": {
     "status": "ok",
@@ -12723,7 +13317,8 @@
     "candidates": []
   },
   "2474770": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2475490": {
     "status": "ok",
@@ -12870,7 +13465,8 @@
     "candidates": []
   },
   "2551300": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "2552430": {
     "status": "ok",
@@ -12953,7 +13549,8 @@
     ]
   },
   "2597080": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2612700": {
     "status": "no_story_tags",
@@ -13007,7 +13604,8 @@
     "candidates": []
   },
   "2661300": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "2666510": {
     "status": "no_story_tags",
@@ -13469,14 +14067,72 @@
     "candidates": []
   },
   "2738490": {
-    "status": "no_story_tags"
-  },
-  "2744010": {
     "status": "no_story_tags",
     "candidates": []
   },
+  "2744010": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_1",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_2",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_3",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_4",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_5",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_6",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_7",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_8",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_9",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_10",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_LEVEL_11",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
+  },
   "2747770": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "2751230": {
     "status": "no_story_tags",
@@ -13485,6 +14141,56 @@
   "2753900": {
     "status": "no_story_tags",
     "candidates": []
+  },
+  "2754380": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "LOCKED_NOTABLES",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "5PIECES",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEXT_GEN",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "FREE_SPIRITS",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "FINISHED_BASE",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "AFFAIR2",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "AFFAIR1",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "AFFAIR3",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "FINISHED_RTM",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
   },
   "2756920": {
     "status": "no_story_tags",
@@ -13767,6 +14473,10 @@
       }
     ]
   },
+  "2900640": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "2902440": {
     "status": "no_story_tags",
     "candidates": []
@@ -13790,6 +14500,10 @@
     "candidates": []
   },
   "2922570": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "2929250": {
     "status": "no_story_tags",
     "candidates": []
   },
@@ -13869,7 +14583,8 @@
     ]
   },
   "2949320": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "2950340": {
     "status": "ok",
@@ -14056,6 +14771,81 @@
       }
     ]
   },
+  "2950790": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ACHIEVEMENT_1_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_2_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_3_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_4_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_5_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_6_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_7_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_8_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_9_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_10_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_11_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_12_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_13_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACHIEVEMENT_14_CLEAR",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
+  },
   "2958570": {
     "status": "no_story_tags",
     "candidates": []
@@ -14073,7 +14863,8 @@
     "candidates": []
   },
   "3010850": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3017730": {
     "status": "no_story_tags",
@@ -14236,6 +15027,10 @@
         "is_later_update": false
       }
     ]
+  },
+  "3037930": {
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3038340": {
     "status": "no_story_tags",
@@ -14407,7 +15202,8 @@
     "status": "no_story_tags"
   },
   "3097560": {
-    "status": "no_achievements_parsed"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3105440": {
     "status": "ok",
@@ -14531,14 +15327,16 @@
     "candidates": []
   },
   "3205380": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3207370": {
     "status": "no_story_tags",
     "candidates": []
   },
   "3219010": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3228590": {
     "status": "ok",
@@ -14571,10 +15369,12 @@
     ]
   },
   "3231960": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3241660": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "3244220": {
     "status": "ok",
@@ -14660,7 +15460,8 @@
     "candidates": []
   },
   "3303780": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "3314790": {
     "status": "no_story_tags",
@@ -14897,8 +15698,54 @@
     "status": "no_story_tags",
     "candidates": []
   },
+  "3419520": {
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "ACH_26",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "ACH_04",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_01",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_21",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_09",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "ACH_30",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "ACH_29",
+        "is_dlc": false,
+        "is_later_update": true
+      },
+      {
+        "apiname": "ACH_23",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
+  },
   "3421300": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "3422450": {
     "status": "no_story_tags",
@@ -14933,6 +15780,10 @@
     "candidates": []
   },
   "3509230": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
+  "3526710": {
     "status": "no_story_tags",
     "candidates": []
   },
@@ -15139,8 +15990,54 @@
     "status": "no_story_tags"
   },
   "3669870": {
-    "status": "no_story_tags",
-    "candidates": []
+    "status": "ok",
+    "candidates": [
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_48",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_47",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_12",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_6",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_5",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_3",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_2",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_1",
+        "is_dlc": false,
+        "is_later_update": false
+      },
+      {
+        "apiname": "NEW_ACHIEVEMENT_1_25",
+        "is_dlc": false,
+        "is_later_update": false
+      }
+    ]
   },
   "3673060": {
     "status": "no_story_tags",
@@ -15151,7 +16048,8 @@
     "candidates": []
   },
   "3698350": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "3751260": {
     "status": "no_story_tags",
@@ -15219,7 +16117,8 @@
     "candidates": []
   },
   "4030830": {
-    "status": "no_story_tags"
+    "status": "no_story_tags",
+    "candidates": []
   },
   "4077060": {
     "status": "ok",
@@ -15269,8 +16168,13 @@
   "4358690": {
     "status": "no_story_tags"
   },
+  "4570720": {
+    "status": "no_story_tags",
+    "candidates": []
+  },
   "4704690": {
-    "status": "no_achievements_parsed"
+    "status": "no_achievements_parsed",
+    "candidates": []
   },
   "4706340": {
     "status": "no_story_tags",
