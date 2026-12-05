@@ -1,45 +1,6 @@
 {
-  "last_updated": "2026-12-05T09:24:47.316Z",
+  "last_updated": "2026-12-05T17:26:17.076Z",
   "giveaways": [
-    {
-      "id": "PNToS",
-      "name": "Still Wakes the Deep",
-      "points": 35,
-      "copies": 1,
-      "app_id": 1622910,
-      "package_id": null,
-      "link": "PNToS/still-wakes-the-deep",
-      "created_timestamp": 1796157505,
-      "start_timestamp": 1796157505,
-      "end_timestamp": 1796476920,
-      "group": true,
-      "comment_count": 2,
-      "entry_count": 2,
-      "creator": "76561198117390871",
-      "required_play": true,
-      "cv_status": "FULL_CV",
-      "creator_username": "Mahry",
-      "deleted": false
-    },
-    {
-      "id": "XwKIo",
-      "name": "Selfie Worm",
-      "points": 5,
-      "copies": 1,
-      "app_id": 4333980,
-      "package_id": null,
-      "link": "XwKIo/selfie-worm",
-      "created_timestamp": 1796222534,
-      "start_timestamp": 1796222534,
-      "end_timestamp": 1796482800,
-      "group": true,
-      "comment_count": 2,
-      "entry_count": 2,
-      "creator": "76561198040188513",
-      "cv_status": "FULL_CV",
-      "creator_username": "kiseli",
-      "deleted": false
-    },
     {
       "id": "JC4wr",
       "name": "Still Wakes the Deep",
@@ -94,7 +55,7 @@
       "end_timestamp": 1796504400,
       "group": true,
       "comment_count": 1,
-      "entry_count": 35,
+      "entry_count": 36,
       "creator": "76561198082023389",
       "required_play": true,
       "is_shared": true,
@@ -115,7 +76,7 @@
       "end_timestamp": 1796507940,
       "group": true,
       "comment_count": 4,
-      "entry_count": 81,
+      "entry_count": 87,
       "creator": "76561198069420656",
       "is_shared": true,
       "cv_status": "FULL_CV",
@@ -194,7 +155,7 @@
       "end_timestamp": 1796652000,
       "group": true,
       "comment_count": 0,
-      "entry_count": 19,
+      "entry_count": 20,
       "creator": "76561198024970451",
       "cv_status": "FULL_CV",
       "creator_username": "BorjaGRouco",
@@ -334,7 +295,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 14,
+      "entry_count": 16,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -375,7 +336,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 26,
+      "entry_count": 34,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -396,7 +357,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 12,
+      "entry_count": 17,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -417,7 +378,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 32,
+      "entry_count": 38,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -456,11 +417,64 @@
       "end_timestamp": 1798218000,
       "group": true,
       "comment_count": 0,
-      "entry_count": 5,
+      "entry_count": 9,
       "creator": "76561199141726712",
       "required_play": true,
       "cv_status": "FULL_CV",
       "creator_username": "vot4ol",
+      "deleted": false
+    },
+    {
+      "id": "XwKIo",
+      "name": "Selfie Worm",
+      "points": 5,
+      "copies": 1,
+      "app_id": 4333980,
+      "package_id": null,
+      "link": "XwKIo/selfie-worm",
+      "created_timestamp": 1796222534,
+      "start_timestamp": 1796222534,
+      "end_timestamp": 1796482800,
+      "group": true,
+      "comment_count": 3,
+      "entry_count": 2,
+      "creator": "76561198040188513",
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": "76561199141726712",
+          "status": "received",
+          "winner_username": "vot4ol"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "kiseli"
+    },
+    {
+      "id": "PNToS",
+      "name": "Still Wakes the Deep",
+      "points": 35,
+      "copies": 1,
+      "app_id": 1622910,
+      "package_id": null,
+      "link": "PNToS/still-wakes-the-deep",
+      "created_timestamp": 1796157505,
+      "start_timestamp": 1796157505,
+      "end_timestamp": 1796476920,
+      "group": true,
+      "comment_count": 2,
+      "entry_count": 2,
+      "creator": "76561198117390871",
+      "required_play": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "Mahry",
       "deleted": false
     },
     {
@@ -476,7 +490,7 @@
       "end_timestamp": 1796446800,
       "whitelist": true,
       "group": true,
-      "comment_count": 1,
+      "comment_count": 2,
       "entry_count": 684,
       "creator": "76561198143588240",
       "is_shared": true,
@@ -511,13 +525,13 @@
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "equinoccio11",
+          "status": "received",
+          "winner_username": "equinoccio11"
         }
       ],
       "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
+      "creator_username": "lockcjwen"
     },
     {
       "id": "KSovI",
