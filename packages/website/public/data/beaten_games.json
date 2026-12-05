@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T18:12:54.777Z",
+  "last_updated": "2026-12-05T04:39:34.575Z",
   "games": {
     "223810": {
       "marker": {
@@ -622,7 +622,7 @@
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0,
-      "checked_at": "2026-11-04T22:43:39.293Z"
+      "checked_at": "2026-12-05T04:39:05.327Z"
     },
     "625980": {
       "marker": null,
@@ -1938,7 +1938,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:37.682Z"
+      "checked_at": "2026-12-05T04:39:20.905Z"
     },
     "1231560": {
       "marker": null,
@@ -2510,7 +2510,7 @@
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0,
-      "checked_at": "2026-11-04T22:43:37.945Z"
+      "checked_at": "2026-12-05T04:39:04.049Z"
     },
     "1371720": {
       "marker": null,
@@ -2614,7 +2614,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:36.624Z"
+      "checked_at": "2026-12-05T04:39:18.204Z"
     },
     "1424600": {
       "marker": {
@@ -3628,7 +3628,7 @@
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0,
-      "checked_at": "2026-11-04T22:43:41.889Z"
+      "checked_at": "2026-12-05T04:39:11.208Z"
     },
     "1709580": {
       "marker": {
@@ -4847,12 +4847,20 @@
       "checked_at": "2026-12-04T18:06:23.852Z"
     },
     "2101430": {
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
-      "checked_at": "2026-11-04T22:43:40.621Z",
+      "marker": {
+        "apiname": "BIOME_REACHED_CEMETERY",
+        "name": "The dead center of the island...",
+        "description": "Reach the Graveyard for the first time.",
+        "global_percent": 32,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 8
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 15,
       "resolved_app_id": 588650,
-      "resolved_app_name": "Dead Cells"
+      "resolved_app_name": "Dead Cells",
+      "checked_at": "2026-12-05T04:39:09.933Z"
     },
     "2101960": {
       "marker": {
@@ -5589,7 +5597,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:35.534Z"
+      "checked_at": "2026-12-05T04:39:15.445Z"
     },
     "2427450": {
       "marker": {
@@ -5819,7 +5827,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:40.797Z"
+      "checked_at": "2026-12-05T04:39:29.517Z"
     },
     "2552430": {
       "marker": {
@@ -5967,7 +5975,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:38.721Z"
+      "checked_at": "2026-12-05T04:39:23.711Z"
     },
     "2666510": {
       "marker": null,
@@ -6118,7 +6126,7 @@
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0,
-      "checked_at": "2026-11-04T22:43:43.070Z"
+      "checked_at": "2026-12-05T04:39:12.563Z"
     },
     "2721890": {
       "marker": {
@@ -6879,7 +6887,7 @@
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0,
-      "checked_at": "2026-12-03T11:55:39.756Z"
+      "checked_at": "2026-12-05T04:39:26.532Z"
     },
     "3244220": {
       "marker": {
@@ -8318,6 +8326,12 @@
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:41:43.643Z"
     },
+    "76561198113581790::1989270": {
+      "beaten": true,
+      "unlock_time": 1796441143,
+      "no_data_reason": null,
+      "checked_at": "2026-12-05T04:39:30.759Z"
+    },
     "76561198113581790::2582320": {
       "beaten": true,
       "unlock_time": 1795645212,
@@ -8743,6 +8757,12 @@
       "unlock_time": 1787067805,
       "no_data_reason": null,
       "checked_at": "2026-08-24T17:42:14.751Z"
+    },
+    "76561198408001048::2101430": {
+      "beaten": true,
+      "unlock_time": 1787492239,
+      "no_data_reason": null,
+      "checked_at": "2026-12-05T04:39:32.167Z"
     },
     "76561198408001048::557600": {
       "beaten": true,

@@ -623,7 +623,7 @@
       "story_tag_count": 0
     },
     "609150": {
-      "fetched_at": "2026-11-04T22:43:39.293Z",
+      "fetched_at": "2026-12-05T04:39:05.327Z",
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0
@@ -1953,7 +1953,7 @@
       "story_tag_count": 0
     },
     "1229490": {
-      "fetched_at": "2026-12-03T11:55:37.682Z",
+      "fetched_at": "2026-12-05T04:39:20.905Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -2534,7 +2534,7 @@
       "story_tag_count": 3
     },
     "1369760": {
-      "fetched_at": "2026-11-04T22:43:37.945Z",
+      "fetched_at": "2026-12-05T04:39:04.049Z",
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0
@@ -2638,7 +2638,7 @@
       "story_tag_count": 0
     },
     "1398740": {
-      "fetched_at": "2026-12-03T11:55:36.624Z",
+      "fetched_at": "2026-12-05T04:39:18.204Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -3670,7 +3670,7 @@
       "story_tag_count": 6
     },
     "1708990": {
-      "fetched_at": "2026-11-04T22:43:41.889Z",
+      "fetched_at": "2026-12-05T04:39:11.208Z",
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0
@@ -4920,10 +4920,18 @@
       "story_tag_count": 0
     },
     "2101430": {
-      "fetched_at": "2026-11-04T22:43:40.621Z",
-      "marker": null,
-      "no_marker_reason": "no_marker_found",
-      "story_tag_count": 0,
+      "fetched_at": "2026-12-05T04:39:09.933Z",
+      "marker": {
+        "apiname": "BIOME_REACHED_CEMETERY",
+        "name": "The dead center of the island...",
+        "description": "Reach the Graveyard for the first time.",
+        "global_percent": 32,
+        "source": "steamhunters",
+        "filtered": true,
+        "sh_achievement_id": 8
+      },
+      "no_marker_reason": null,
+      "story_tag_count": 15,
       "resolved_app_id": 588650,
       "resolved_app_name": "Dead Cells"
     },
@@ -5671,7 +5679,7 @@
       "override_key": "2423270:HOLOBOOK"
     },
     "2425010": {
-      "fetched_at": "2026-12-03T11:55:35.534Z",
+      "fetched_at": "2026-12-05T04:39:15.445Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -5910,7 +5918,7 @@
       "override_key": "2544110:BROKEN_SWORD"
     },
     "2551300": {
-      "fetched_at": "2026-12-03T11:55:40.797Z",
+      "fetched_at": "2026-12-05T04:39:29.517Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -6063,7 +6071,7 @@
       "override_key": "2658470:EndingEscape,EndingMask,EndingThingIsDead"
     },
     "2661300": {
-      "fetched_at": "2026-12-03T11:55:38.721Z",
+      "fetched_at": "2026-12-05T04:39:23.711Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -6217,7 +6225,7 @@
       "story_tag_count": 3
     },
     "2717880": {
-      "fetched_at": "2026-11-04T22:43:43.070Z",
+      "fetched_at": "2026-12-05T04:39:12.563Z",
       "marker": null,
       "no_marker_reason": "no_marker_found",
       "story_tag_count": 0
@@ -6993,7 +7001,7 @@
       "story_tag_count": 0
     },
     "3241660": {
-      "fetched_at": "2026-12-03T11:55:39.756Z",
+      "fetched_at": "2026-12-05T04:39:26.532Z",
       "marker": null,
       "no_marker_reason": "schema_unavailable",
       "story_tag_count": 0
@@ -14124,6 +14132,20 @@
       "beaten": false,
       "unlock_time": null,
       "no_data_reason": null
+    },
+    "76561198113581790::1989270": {
+      "fetched_at": "2026-12-05T04:39:30.759Z",
+      "marker_apiname": "ACH_CREDITS",
+      "beaten": true,
+      "unlock_time": 1796441143,
+      "no_data_reason": null
+    },
+    "76561198408001048::2101430": {
+      "fetched_at": "2026-12-05T04:39:32.167Z",
+      "marker_apiname": "BIOME_REACHED_CEMETERY",
+      "beaten": true,
+      "unlock_time": 1787492239,
+      "no_data_reason": null
     }
   },
   "app_resolutions": {
@@ -14132,11 +14154,11 @@
       "resolved_app_id": null
     },
     "1229490": {
-      "fetched_at": "2026-11-04T22:43:51.284Z",
+      "fetched_at": "2026-12-05T04:39:20.905Z",
       "resolved_app_id": null
     },
     "1398740": {
-      "fetched_at": "2026-11-04T22:43:48.622Z",
+      "fetched_at": "2026-12-05T04:39:18.204Z",
       "resolved_app_id": null
     },
     "1551980": {
@@ -14157,15 +14179,15 @@
       "resolved_app_name": "Dead Cells"
     },
     "2425010": {
-      "fetched_at": "2026-11-04T22:43:45.955Z",
+      "fetched_at": "2026-12-05T04:39:15.445Z",
       "resolved_app_id": null
     },
     "2551300": {
-      "fetched_at": "2026-11-04T22:43:59.792Z",
+      "fetched_at": "2026-12-05T04:39:29.517Z",
       "resolved_app_id": null
     },
     "2661300": {
-      "fetched_at": "2026-11-04T22:43:53.985Z",
+      "fetched_at": "2026-12-05T04:39:23.711Z",
       "resolved_app_id": null
     },
     "2713000": {
@@ -14189,7 +14211,7 @@
       "resolved_app_id": null
     },
     "3241660": {
-      "fetched_at": "2026-11-04T22:43:56.995Z",
+      "fetched_at": "2026-12-05T04:39:26.532Z",
       "resolved_app_id": null
     },
     "3259780": {
