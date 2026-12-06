@@ -68,6 +68,9 @@ export default function RootLayout({
                 '--flake-size': `${2 + index % 3}px`,
                 '--flake-duration': `${16 + (index * 7) % 13}s`,
                 '--flake-delay': `-${(index * 11) % 27}s`,
+                '--flake-drift': `${(index % 2 === 0 ? 1 : -1) * (10 + index % 5 * 4)}px`,
+                '--flake-sway-duration': `${3 + index % 4}s`,
+                '--flake-opacity': 0.35 + (index % 3) * 0.12,
               } as CSSProperties}
             />
           ))}

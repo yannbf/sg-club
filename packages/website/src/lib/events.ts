@@ -456,13 +456,41 @@ export const CHALLENGE_EVENTS: EventMeta[] = [
     // convention as the scraper configs).
     startTimestamp: Date.UTC(2026, 10, 1) / 1000,
     endTimestamp: Date.UTC(2026, 11, 1) / 1000,
-    // Keep it highlighted in "Happening now" for a week after the deadline.
-    keepLiveForDays: 7,
   },
 ]
 
 /** Standalone, non-giveaway "link" events (e.g. the anniversary train). */
 export const SPECIAL_EVENTS: EventMeta[] = [
+  {
+    slug: 'secret-santa-2026',
+    name: 'TGC Secret Santa',
+    tagline: 'Sign up before December 10 · Gift day December 19',
+    description:
+      'Spread some gaming joy with The Giveaways Club! Pick a game from another member’s Steam wishlist and surprise them with a gift. Three lucky participants will also receive an extra gift from Gusbot.',
+    websiteUrl: 'https://steam-santa-gift-circle.lovable.app/',
+    linkLabel: 'Open the Secret Santa app',
+    kind: 'special',
+    monthly: false,
+    accent: 'var(--accent-red)',
+    emoji: '🎁',
+    imageUrl: '/events/secret-santa-2026.jpg',
+    bannerUrl: '/events/secret-santa-2026.jpg',
+    startTimestamp: Date.UTC(2026, 11, 6) / 1000,
+    endTimestamp: Date.UTC(2026, 11, 19, 23, 59, 59) / 1000,
+    howToTitle: 'How to take part',
+    howToContribute: [
+      'Register in the Secret Santa app before December 10.',
+      'On December 10, check the app to find out who you’re shopping for.',
+      'Choose a game from their Steam wishlist. The limit is €10, and you can gift it directly on Steam or send a game key.',
+      'Deliver your gift on December 19.',
+    ],
+    finale: {
+      label: 'Christmas Party',
+      subtitle: 'Celebrate with the club at the Secret Santa finale.',
+      items: ['Games and activities', 'Key giveaways', 'Christmas Bingo'],
+      note: 'Christmas Bingo will include special surprises.',
+    },
+  },
   {
     slug: 'june-anniversary-challenge',
     name: 'June Anniversary Challenge',

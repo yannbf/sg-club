@@ -21,12 +21,19 @@
     border-radius: 50%;
     background: #fff;
     box-shadow: 0 0 3px #415974;
-    opacity: 0.55;
-    animation: snowfall var(--flake-duration) var(--flake-delay) linear infinite;
+    opacity: var(--flake-opacity);
+    animation:
+      snowfall var(--flake-duration) var(--flake-delay) linear infinite,
+      snow-sway var(--flake-sway-duration) var(--flake-delay) ease-in-out infinite alternate;
   }
 
   @keyframes snowfall {
     from { transform: translate3d(0, 0, 0); }
-    to { transform: translate3d(2rem, calc(100vh + 6px), 0); }
+    to { transform: translate3d(0, calc(100vh + 6px), 0); }
+  }
+
+  @keyframes snow-sway {
+    from { translate: 0; }
+    to { translate: var(--flake-drift); }
   }
 }

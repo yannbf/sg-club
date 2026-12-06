@@ -181,6 +181,8 @@ export function EventPageHeader({
 }) {
   const isChallenge = meta.kind === 'challenge'
   const isSpecial = meta.kind === 'special'
+  const showWebsiteLink = meta.kind === 'giveaway' ||
+    (isSpecial && Boolean(meta.howToContribute?.length))
   const [posterOpen, setPosterOpen] = useState(false)
 
   return (
@@ -307,10 +309,7 @@ export function EventPageHeader({
 
             <EventDescription text={meta.description} />
 
-            {/* Only monthly giveaway events show the inline website link;
-                challenges have none and special events render their own CTA.
-                When there's no link yet, we simply show nothing. */}
-            {meta.kind === 'giveaway' && meta.websiteUrl && (
+            {showWebsiteLink && meta.websiteUrl && (
               <div className="pt-1">
                 <a
                   href={meta.websiteUrl}
@@ -319,7 +318,7 @@ export function EventPageHeader({
                   className="inline-flex items-center gap-1.5 rounded-md border border-card-border bg-card-background px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-card-background-hover"
                 >
                   <Globe className="h-4 w-4" />
-                  Event website
+                  {meta.linkLabel ?? 'Event website'}
                   <ExternalLink className="h-3.5 w-3.5 text-muted-foreground" />
                 </a>
               </div>
