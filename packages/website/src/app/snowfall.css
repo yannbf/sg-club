@@ -1,0 +1,32 @@
+.snowfall {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-season='christmas'] .snowfall {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: block;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .snowfall span {
+    position: absolute;
+    top: -6px;
+    left: var(--flake-left);
+    width: var(--flake-size);
+    height: var(--flake-size);
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 3px #415974;
+    opacity: 0.55;
+    animation: snowfall var(--flake-duration) var(--flake-delay) linear infinite;
+  }
+
+  @keyframes snowfall {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(2rem, calc(100vh + 6px), 0); }
+  }
+}

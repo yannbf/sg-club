@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import type { CSSProperties } from 'react'
 import { Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
+import './snowfall.css'
 import { ThemeProvider } from '@/components/ThemeProvider'
 import { SiteHeader } from '@/components/SiteHeader'
 import TooltipProvider from '@/components/TooltipProvider'
@@ -40,6 +42,7 @@ export default function RootLayout({
       className={`${inter.variable} ${jetbrains.variable}`}
     >
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
+        <script dangerouslySetInnerHTML={{ __html: "if (new Date().getMonth() === 11) document.documentElement.dataset.season = 'christmas'" }} />
         <script dangerouslySetInnerHTML={{ __html: authHintScript }} />
         <ThemeProvider
           attribute="data-theme"
@@ -56,6 +59,19 @@ export default function RootLayout({
             </TooltipProvider>
           </AuthProvider>
         </ThemeProvider>
+        <div className="snowfall" aria-hidden="true">
+          {Array.from({ length: 24 }, (_, index) => (
+            <span
+              key={index}
+              style={{
+                '--flake-left': `${(index * 37) % 100}%`,
+                '--flake-size': `${2 + index % 3}px`,
+                '--flake-duration': `${16 + (index * 7) % 13}s`,
+                '--flake-delay': `-${(index * 11) % 27}s`,
+              } as CSSProperties}
+            />
+          ))}
+        </div>
         <Analytics />
       </body>
     </html>
