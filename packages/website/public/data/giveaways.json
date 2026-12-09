@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T21:39:56.089Z",
+  "last_updated": "2026-12-09T02:07:44.034Z",
   "giveaways": [
     {
       "id": "LIe3a",
@@ -15,7 +15,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 29,
+      "entry_count": 30,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -215,7 +215,7 @@
       "end_timestamp": 1797047940,
       "group": true,
       "comment_count": 0,
-      "entry_count": 6,
+      "entry_count": 17,
       "creator": "76561199434715535",
       "required_play": true,
       "is_shared": true,
@@ -300,7 +300,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 30,
+      "entry_count": 32,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -328,6 +328,27 @@
       "deleted": false
     },
     {
+      "id": "OvNLS",
+      "name": "RATSHAKER",
+      "points": 3,
+      "copies": 1,
+      "app_id": 3290710,
+      "package_id": null,
+      "link": "OvNLS/ratshaker",
+      "created_timestamp": 1796778577,
+      "start_timestamp": 1796778577,
+      "end_timestamp": 1797393600,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 2,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
+      "deleted": false
+    },
+    {
       "id": "6VreR",
       "name": "Pip My Dice",
       "points": 11,
@@ -341,7 +362,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 33,
+      "entry_count": 32,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -420,19 +441,19 @@
       "start_timestamp": 1796240559,
       "end_timestamp": 1796756400,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 2,
       "creator": "76561198025107173",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198048462370",
+          "status": "received",
+          "winner_username": "QuinlanLJ"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "rufioh",
-      "deleted": false
+      "creator_username": "rufioh"
     },
     {
       "id": "klS1w",
@@ -983,7 +1004,7 @@
       "start_timestamp": 1795441233,
       "end_timestamp": 1795842000,
       "group": true,
-      "comment_count": 3,
+      "comment_count": 4,
       "entry_count": 7,
       "creator": "76561198143588240",
       "hasWinners": true,
