@@ -1,65 +1,6 @@
 {
-  "last_updated": "2026-12-09T13:53:00.626Z",
+  "last_updated": "2026-12-09T23:41:37.545Z",
   "giveaways": [
-    {
-      "id": "e1ZtQ",
-      "name": "Whateverland",
-      "points": 15,
-      "copies": 1,
-      "app_id": 1175840,
-      "package_id": null,
-      "link": "e1ZtQ/whateverland",
-      "created_timestamp": 1796669392,
-      "start_timestamp": 1796669392,
-      "end_timestamp": 1796835600,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 0,
-      "creator": "76561198411996697",
-      "cv_status": "FULL_CV",
-      "creator_username": "RaitorHaitor",
-      "deleted": false
-    },
-    {
-      "id": "9t1oG",
-      "name": "Lumote: The Mastermote Chronicles",
-      "points": 20,
-      "copies": 1,
-      "app_id": 791240,
-      "package_id": null,
-      "link": "9t1oG/lumote-the-mastermote-chronicles",
-      "created_timestamp": 1796643979,
-      "start_timestamp": 1796643979,
-      "end_timestamp": 1796835600,
-      "region_restricted": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 7,
-      "creator": "76561198411996697",
-      "is_shared": true,
-      "cv_status": "FULL_CV",
-      "creator_username": "RaitorHaitor",
-      "deleted": false
-    },
-    {
-      "id": "EXd3n",
-      "name": "LONESTAR",
-      "points": 13,
-      "copies": 1,
-      "app_id": 2056210,
-      "package_id": null,
-      "link": "EXd3n/lonestar",
-      "created_timestamp": 1796167625,
-      "start_timestamp": 1796167625,
-      "end_timestamp": 1796851380,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 1,
-      "creator": "76561197975099685",
-      "cv_status": "FULL_CV",
-      "creator_username": "MrOuiOui",
-      "deleted": false
-    },
     {
       "id": "7wQYH",
       "name": "Roadwarden",
@@ -133,7 +74,7 @@
       "end_timestamp": 1797047940,
       "group": true,
       "comment_count": 0,
-      "entry_count": 30,
+      "entry_count": 32,
       "creator": "76561199434715535",
       "required_play": true,
       "is_shared": true,
@@ -197,7 +138,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 58,
+      "entry_count": 59,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -259,7 +200,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 21,
+      "entry_count": 35,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -301,7 +242,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 69,
+      "entry_count": 71,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -348,6 +289,81 @@
       "deleted": false
     },
     {
+      "id": "EXd3n",
+      "name": "LONESTAR",
+      "points": 13,
+      "copies": 1,
+      "app_id": 2056210,
+      "package_id": null,
+      "link": "EXd3n/lonestar",
+      "created_timestamp": 1796167625,
+      "start_timestamp": 1796167625,
+      "end_timestamp": 1796851380,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 1,
+      "creator": "76561197975099685",
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "MrOuiOui",
+      "deleted": false
+    },
+    {
+      "id": "e1ZtQ",
+      "name": "Whateverland",
+      "points": 15,
+      "copies": 1,
+      "app_id": 1175840,
+      "package_id": null,
+      "link": "e1ZtQ/whateverland",
+      "created_timestamp": 1796669392,
+      "start_timestamp": 1796669392,
+      "end_timestamp": 1796835600,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 0,
+      "creator": "76561198411996697",
+      "hasWinners": false,
+      "winners": [],
+      "cv_status": "FULL_CV",
+      "creator_username": "RaitorHaitor",
+      "deleted": false
+    },
+    {
+      "id": "9t1oG",
+      "name": "Lumote: The Mastermote Chronicles",
+      "points": 20,
+      "copies": 1,
+      "app_id": 791240,
+      "package_id": null,
+      "link": "9t1oG/lumote-the-mastermote-chronicles",
+      "created_timestamp": 1796643979,
+      "start_timestamp": 1796643979,
+      "end_timestamp": 1796835600,
+      "region_restricted": true,
+      "group": true,
+      "comment_count": 1,
+      "entry_count": 7,
+      "creator": "76561198411996697",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": "BabyGawrGura",
+          "status": "received",
+          "winner_username": "BabyGawrGura"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "RaitorHaitor"
+    },
+    {
       "id": "FkhZ1",
       "name": "Scale the Depths",
       "points": 10,
@@ -359,19 +375,19 @@
       "start_timestamp": 1796452107,
       "end_timestamp": 1796801220,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 2,
       "creator": "76561198453663783",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198013734355",
+          "status": "received",
+          "winner_username": "gus09"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "Almostn33t",
-      "deleted": false
+      "creator_username": "Almostn33t"
     },
     {
       "id": "LIe3a",
@@ -414,7 +430,7 @@
       "end_timestamp": 1796788800,
       "whitelist": true,
       "group": true,
-      "comment_count": 1,
+      "comment_count": 2,
       "entry_count": 4,
       "creator": "76561198234142828",
       "is_shared": true,
@@ -442,20 +458,20 @@
       "end_timestamp": 1796788800,
       "whitelist": true,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 2,
       "entry_count": 2,
       "creator": "76561198234142828",
       "is_shared": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "GediKnight",
+          "status": "received",
+          "winner_username": "GediKnight"
         }
       ],
       "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
+      "creator_username": "lockcjwen"
     },
     {
       "id": "tMeFc",
