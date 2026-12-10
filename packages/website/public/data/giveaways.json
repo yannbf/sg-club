@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-10T06:09:20.420Z",
+  "last_updated": "2026-12-10T14:37:16.758Z",
   "giveaways": [
-    {
-      "id": "y96BT",
-      "name": "Neva",
-      "points": 20,
-      "copies": 1,
-      "app_id": 2420660,
-      "package_id": null,
-      "link": "y96BT/neva",
-      "created_timestamp": 1796332266,
-      "start_timestamp": 1796332266,
-      "end_timestamp": 1796908920,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 4,
-      "creator": "76561198117390871",
-      "required_play": true,
-      "cv_status": "FULL_CV",
-      "creator_username": "Mahry",
-      "deleted": false
-    },
     {
       "id": "xh79m",
       "name": "Rift of the NecroDancer",
@@ -53,7 +33,7 @@
       "end_timestamp": 1797047940,
       "group": true,
       "comment_count": 0,
-      "entry_count": 33,
+      "entry_count": 34,
       "creator": "76561199434715535",
       "required_play": true,
       "is_shared": true,
@@ -117,7 +97,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 59,
+      "entry_count": 60,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -138,7 +118,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 39,
+      "entry_count": 40,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -177,8 +157,8 @@
       "start_timestamp": 1796873060,
       "end_timestamp": 1797339600,
       "group": true,
-      "comment_count": 0,
-      "entry_count": 4,
+      "comment_count": 1,
+      "entry_count": 6,
       "creator": "76561198054324521",
       "cv_status": "FULL_CV",
       "creator_username": "Sakakino",
@@ -198,7 +178,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 39,
+      "entry_count": 41,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -239,7 +219,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 36,
+      "entry_count": 37,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -260,7 +240,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 69,
+      "entry_count": 71,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -280,7 +260,7 @@
       "end_timestamp": 1797772920,
       "group": true,
       "comment_count": 0,
-      "entry_count": 7,
+      "entry_count": 12,
       "creator": "76561198117390871",
       "required_play": true,
       "cv_status": "FULL_CV",
@@ -327,6 +307,33 @@
       "deleted": false
     },
     {
+      "id": "y96BT",
+      "name": "Neva",
+      "points": 20,
+      "copies": 1,
+      "app_id": 2420660,
+      "package_id": null,
+      "link": "y96BT/neva",
+      "created_timestamp": 1796332266,
+      "start_timestamp": 1796332266,
+      "end_timestamp": 1796908920,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 4,
+      "creator": "76561198117390871",
+      "required_play": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "Mahry",
+      "deleted": false
+    },
+    {
       "id": "7wQYH",
       "name": "Roadwarden",
       "points": 11,
@@ -339,20 +346,20 @@
       "end_timestamp": 1796875200,
       "whitelist": true,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 2,
       "entry_count": 21,
       "creator": "76561198234142828",
       "is_shared": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "lovefish81",
+          "status": "received",
+          "winner_username": "lovefish81"
         }
       ],
       "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
+      "creator_username": "lockcjwen"
     },
     {
       "id": "EXd3n",
