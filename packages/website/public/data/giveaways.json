@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T06:39:50.940Z",
+  "last_updated": "2026-12-14T17:18:18.414Z",
   "giveaways": [
     {
       "id": "ATp61",
@@ -74,7 +74,7 @@
       "end_timestamp": 1797353220,
       "group": true,
       "comment_count": 1,
-      "entry_count": 8,
+      "entry_count": 10,
       "creator": "76561198413978177",
       "cv_status": "FULL_CV",
       "creator_username": "Markox21",
@@ -94,7 +94,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 54,
+      "entry_count": 55,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -177,7 +177,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 76,
+      "entry_count": 77,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -238,7 +238,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 17,
+      "entry_count": 18,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -298,11 +298,32 @@
       "end_timestamp": 1797803940,
       "group": true,
       "comment_count": 1,
-      "entry_count": 31,
+      "entry_count": 32,
       "creator": "76561198069420656",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
       "creator_username": "Metalhead8489",
+      "deleted": false
+    },
+    {
+      "id": "qYFzX",
+      "name": "Warhammer 40,000: Inquisito...",
+      "points": 25,
+      "copies": 2,
+      "app_id": 1042800,
+      "package_id": null,
+      "link": "qYFzX/warhammer-40000-inquisitor-prophecy",
+      "created_timestamp": 1797235245,
+      "start_timestamp": 1797235245,
+      "end_timestamp": 1797825600,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 32,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
       "deleted": false
     },
     {
@@ -397,7 +418,7 @@
       "end_timestamp": 1798218000,
       "group": true,
       "comment_count": 0,
-      "entry_count": 1,
+      "entry_count": 2,
       "creator": "76561198118726910",
       "cv_status": "FULL_CV",
       "creator_username": "Ivannes",
@@ -416,20 +437,20 @@
       "end_timestamp": 1797220800,
       "whitelist": true,
       "group": true,
-      "comment_count": 1,
+      "comment_count": 3,
       "entry_count": 97,
       "creator": "76561198234142828",
       "is_shared": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "VariLend",
+          "status": "received",
+          "winner_username": "VariLend"
         }
       ],
       "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
+      "creator_username": "lockcjwen"
     },
     {
       "id": "b93ui",
@@ -6097,7 +6118,7 @@
       "start_timestamp": 1790682037,
       "end_timestamp": 1793271600,
       "group": true,
-      "comment_count": 1,
+      "comment_count": 2,
       "entry_count": 5,
       "creator": "76561198424411734",
       "required_play": true,
