@@ -1,25 +1,6 @@
 {
-  "last_updated": "2026-12-15T14:31:11.052Z",
+  "last_updated": "2026-12-15T21:01:25.127Z",
   "giveaways": [
-    {
-      "id": "y2xGs",
-      "name": "Probably Stolen - Cyberpunk Shopkeepe...",
-      "points": 20,
-      "copies": 1,
-      "app_id": 4348910,
-      "package_id": null,
-      "link": "y2xGs/probably-stolen-cyberpunk-shopkeeper-sim",
-      "created_timestamp": 1797177406,
-      "start_timestamp": 1797177406,
-      "end_timestamp": 1797353220,
-      "group": true,
-      "comment_count": 1,
-      "entry_count": 11,
-      "creator": "76561198413978177",
-      "cv_status": "FULL_CV",
-      "creator_username": "Markox21",
-      "deleted": false
-    },
     {
       "id": "OvNLS",
       "name": "RATSHAKER",
@@ -34,7 +15,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 61,
+      "entry_count": 64,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -218,7 +199,7 @@
       "end_timestamp": 1797803940,
       "group": true,
       "comment_count": 0,
-      "entry_count": 39,
+      "entry_count": 40,
       "creator": "76561198069420656",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -259,7 +240,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 48,
+      "entry_count": 51,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -280,7 +261,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 25,
+      "entry_count": 33,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -301,7 +282,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 12,
+      "entry_count": 16,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -380,7 +361,7 @@
       "end_timestamp": 1798218000,
       "group": true,
       "comment_count": 0,
-      "entry_count": 12,
+      "entry_count": 13,
       "creator": "76561199141726712",
       "required_play": true,
       "cv_status": "FULL_CV",
@@ -407,6 +388,32 @@
       "deleted": false
     },
     {
+      "id": "y2xGs",
+      "name": "Probably Stolen - Cyberpunk Shopkeepe...",
+      "points": 20,
+      "copies": 1,
+      "app_id": 4348910,
+      "package_id": null,
+      "link": "y2xGs/probably-stolen-cyberpunk-shopkeeper-sim",
+      "created_timestamp": 1797177406,
+      "start_timestamp": 1797177406,
+      "end_timestamp": 1797353220,
+      "group": true,
+      "comment_count": 2,
+      "entry_count": 12,
+      "creator": "76561198413978177",
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": "76561198035801987",
+          "status": "received",
+          "winner_username": "makki"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "Markox21"
+    },
+    {
       "id": "JoYYP",
       "name": "Dupery: A Game of Solo Deduction",
       "points": 15,
@@ -418,19 +425,19 @@
       "start_timestamp": 1796873060,
       "end_timestamp": 1797339600,
       "group": true,
-      "comment_count": 2,
+      "comment_count": 3,
       "entry_count": 10,
       "creator": "76561198054324521",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198129984336",
+          "status": "received",
+          "winner_username": "vampiresska"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "Sakakino",
-      "deleted": false
+      "creator_username": "Sakakino"
     },
     {
       "id": "yxElL",
@@ -467,20 +474,20 @@
       "end_timestamp": 1797307200,
       "whitelist": true,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 58,
       "creator": "76561198234142828",
       "is_shared": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "yoko666",
+          "status": "received",
+          "winner_username": "yoko666"
         }
       ],
       "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
+      "creator_username": "lockcjwen"
     },
     {
       "id": "Fzw5V",
@@ -13007,7 +13014,6 @@
         }
       ],
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "lext"
     },
     {
@@ -13063,7 +13069,6 @@
       ],
       "required_play": false,
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "RaitorHaitor"
     },
     {
@@ -15231,7 +15236,6 @@
         }
       ],
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "lext"
     },
     {
@@ -15557,7 +15561,6 @@
       "hasWinners": false,
       "winners": [],
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "ithamore",
       "deleted": false
     },
@@ -16062,7 +16065,6 @@
         }
       ],
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "RePlayBe"
     },
     {
@@ -17917,7 +17919,6 @@
         }
       ],
       "cv_status": "FULL_CV",
-      "event_type": "september_event_2026",
       "creator_username": "decipherer"
     },
     {
