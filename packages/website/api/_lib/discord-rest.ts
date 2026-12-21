@@ -18,7 +18,7 @@ async function discordFetch(path: string, init: RequestInit = {}): Promise<Respo
         ...(init.headers ?? {}),
       },
     })
-    if (res.status === 429 && attempt < MAX_RATE_LIMIT_RETRIES) {
+    if (!init.signal && res.status === 429 && attempt < MAX_RATE_LIMIT_RETRIES) {
       const body = (await res.json().catch(() => ({}))) as { retry_after?: number }
       const waitMs = Math.ceil((body.retry_after ?? 1) * 1000) + 250
       await new Promise((resolve) => setTimeout(resolve, waitMs))
@@ -42,9 +42,11 @@ export interface DiscordMessage {
 
 export async function createMessage(
   channelId: string,
-  payload: Record<string, unknown>
+  payload: Record<string, unknown>,
+  signal?: AbortSignal
 ): Promise<DiscordMessage> {
   const res = await discordFetch(`/channels/${channelId}/messages`, {
+    signal,
     method: 'POST',
     body: JSON.stringify(payload),
   })
