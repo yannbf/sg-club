@@ -1,48 +1,6 @@
 {
-  "last_updated": "2026-12-22T02:32:15.083Z",
+  "last_updated": "2026-12-22T06:55:05.585Z",
   "giveaways": [
-    {
-      "id": "Lhy9l",
-      "name": "Maze Mice",
-      "points": 10,
-      "copies": 1,
-      "app_id": 3385370,
-      "package_id": null,
-      "link": "Lhy9l/maze-mice",
-      "created_timestamp": 1797297714,
-      "start_timestamp": 1797297714,
-      "end_timestamp": 1797912000,
-      "whitelist": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 81,
-      "creator": "76561198234142828",
-      "is_shared": true,
-      "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
-    },
-    {
-      "id": "pu4UT",
-      "name": "Trailmakers: Airborne Expansion",
-      "points": 15,
-      "copies": 1,
-      "app_id": 2285970,
-      "package_id": null,
-      "link": "pu4UT/trailmakers-airborne-expansion",
-      "created_timestamp": 1797291045,
-      "start_timestamp": 1797291045,
-      "end_timestamp": 1797912000,
-      "whitelist": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 44,
-      "creator": "76561198234142828",
-      "is_shared": true,
-      "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
-    },
     {
       "id": "Cxigs",
       "name": "The Break-In",
@@ -193,8 +151,8 @@
       "start_timestamp": 1797816647,
       "end_timestamp": 1798080660,
       "group": true,
-      "comment_count": 8,
-      "entry_count": 23,
+      "comment_count": 9,
+      "entry_count": 24,
       "creator": "76561197961485346",
       "cv_status": "FULL_CV",
       "creator_username": "kudomonster",
@@ -358,7 +316,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 32,
+      "entry_count": 33,
       "creator": "76561197967055456",
       "is_shared": true,
       "cv_status": "FULL_CV",
@@ -494,7 +452,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 19,
+      "entry_count": 21,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -515,7 +473,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 1,
+      "entry_count": 13,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -540,6 +498,62 @@
       "is_shared": true,
       "cv_status": "FULL_CV",
       "creator_username": "Metalhead8489",
+      "deleted": false
+    },
+    {
+      "id": "Lhy9l",
+      "name": "Maze Mice",
+      "points": 10,
+      "copies": 1,
+      "app_id": 3385370,
+      "package_id": null,
+      "link": "Lhy9l/maze-mice",
+      "created_timestamp": 1797297714,
+      "start_timestamp": 1797297714,
+      "end_timestamp": 1797912000,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 84,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
+      "deleted": false
+    },
+    {
+      "id": "pu4UT",
+      "name": "Trailmakers: Airborne Expansion",
+      "points": 15,
+      "copies": 1,
+      "app_id": 2285970,
+      "package_id": null,
+      "link": "pu4UT/trailmakers-airborne-expansion",
+      "created_timestamp": 1797291045,
+      "start_timestamp": 1797291045,
+      "end_timestamp": 1797912000,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 46,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
       "deleted": false
     },
     {
@@ -582,20 +596,20 @@
       "end_timestamp": 1797876000,
       "whitelist": true,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 9,
       "creator": "76561198047981011",
       "is_shared": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198076648919",
+          "status": "received",
+          "winner_username": "RGVS"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "Foxmonster",
-      "deleted": false
+      "creator_username": "Foxmonster"
     },
     {
       "id": "YMIAr",
@@ -813,20 +827,20 @@
       "start_timestamp": 1796860877,
       "end_timestamp": 1797772920,
       "group": true,
-      "comment_count": 2,
+      "comment_count": 3,
       "entry_count": 16,
       "creator": "76561198117390871",
       "required_play": true,
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198080362358",
+          "status": "received",
+          "winner_username": "VenomousNyx"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "Mahry",
-      "deleted": false
+      "creator_username": "Mahry"
     },
     {
       "id": "kYGCF",
