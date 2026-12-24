@@ -1,48 +1,6 @@
 {
-  "last_updated": "2026-12-24T03:49:02.772Z",
+  "last_updated": "2026-12-24T06:13:57.065Z",
   "giveaways": [
-    {
-      "id": "rkUJk",
-      "name": "Mr. Prepper",
-      "points": 20,
-      "copies": 1,
-      "app_id": 761830,
-      "package_id": null,
-      "link": "rkUJk/mr-prepper",
-      "created_timestamp": 1797470468,
-      "start_timestamp": 1797470468,
-      "end_timestamp": 1798084800,
-      "whitelist": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 29,
-      "creator": "76561198234142828",
-      "is_shared": true,
-      "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
-    },
-    {
-      "id": "jlY0l",
-      "name": "Aragami: Nightfall",
-      "points": 10,
-      "copies": 2,
-      "app_id": 771720,
-      "package_id": null,
-      "link": "jlY0l/aragami-nightfall",
-      "created_timestamp": 1797470117,
-      "start_timestamp": 1797470117,
-      "end_timestamp": 1798084800,
-      "whitelist": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 62,
-      "creator": "76561198234142828",
-      "is_shared": true,
-      "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
-    },
     {
       "id": "c1NZE",
       "name": "Rogue: Genesia",
@@ -277,7 +235,7 @@
       "end_timestamp": 1798304400,
       "group": true,
       "comment_count": 0,
-      "entry_count": 16,
+      "entry_count": 15,
       "creator": "76561198054649894",
       "cv_status": "FULL_CV",
       "creator_username": "DrTenma",
@@ -336,7 +294,7 @@
       "end_timestamp": 1798318800,
       "group": true,
       "comment_count": 0,
-      "entry_count": 4,
+      "entry_count": 5,
       "creator": "76561198082023389",
       "required_play": true,
       "is_shared": true,
@@ -465,6 +423,66 @@
       "is_shared": true,
       "cv_status": "FULL_CV",
       "creator_username": "Metalhead8489",
+      "deleted": false
+    },
+    {
+      "id": "rkUJk",
+      "name": "Mr. Prepper",
+      "points": 20,
+      "copies": 1,
+      "app_id": 761830,
+      "package_id": null,
+      "link": "rkUJk/mr-prepper",
+      "created_timestamp": 1797470468,
+      "start_timestamp": 1797470468,
+      "end_timestamp": 1798084800,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 29,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
+      "deleted": false
+    },
+    {
+      "id": "jlY0l",
+      "name": "Aragami: Nightfall",
+      "points": 10,
+      "copies": 2,
+      "app_id": 771720,
+      "package_id": null,
+      "link": "jlY0l/aragami-nightfall",
+      "created_timestamp": 1797470117,
+      "start_timestamp": 1797470117,
+      "end_timestamp": 1798084800,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 62,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        },
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
       "deleted": false
     },
     {
