@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798381049744,
+  "lastUpdated": 1798386627562,
   "users": {
     "76561198359284432": {
       "username": "a10i",
@@ -793,7 +793,7 @@
       },
       "last_played_at": 1794731966594,
       "registered_at": 1675845589,
-      "last_online_at": 1798361247,
+      "last_online_at": 1798385054,
       "last_online_checked_at": 1798354568589,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198053065013",
       "steam_profile_is_private": false,
@@ -1451,7 +1451,7 @@
       },
       "last_played_at": 1796449225639,
       "registered_at": 1387650150,
-      "last_online_at": 1798378553,
+      "last_online_at": 1798386480,
       "last_online_checked_at": 1798354569048,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198047330685",
       "steam_profile_is_private": false,
@@ -2627,7 +2627,7 @@
       },
       "last_played_at": 1797264935816,
       "registered_at": 1693165401,
-      "last_online_at": 1798379164,
+      "last_online_at": 1798384543,
       "last_online_checked_at": 1798354569525,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198453663783",
       "steam_profile_is_private": false,
@@ -2712,8 +2712,9 @@
             "is_playtime_private": false,
             "last_checked": 1798350189969
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           }
         },
@@ -4320,10 +4321,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review",
-        "required_play_deadline_within_15_days"
       ]
     },
     "76561199574536589": {
@@ -4657,7 +4654,7 @@
       },
       "last_played_at": 1794039183839,
       "registered_at": 1686500294,
-      "last_online_at": 1798331163,
+      "last_online_at": 1798384257,
       "last_online_checked_at": 1798354570444,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198063900528",
       "steam_profile_is_private": false,
@@ -5071,7 +5068,7 @@
         "first_seen_at": 1782304937
       },
       "registered_at": 1329064460,
-      "last_online_at": 1798368750,
+      "last_online_at": 1798386482,
       "last_online_checked_at": 1798354570909,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198009116714",
       "steam_profile_is_private": false,
@@ -5143,7 +5140,7 @@
       },
       "last_played_at": 1798352328809,
       "registered_at": 1564326024,
-      "last_online_at": 1798368455,
+      "last_online_at": 1798383967,
       "last_online_checked_at": 1798354571397,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198025798123",
       "steam_profile_is_private": false,
@@ -5611,7 +5608,7 @@
       },
       "last_played_at": 1795775600884,
       "registered_at": 1733753264,
-      "last_online_at": 1798378798,
+      "last_online_at": 1798384033,
       "last_online_checked_at": 1798354571871,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561199036747433",
       "steam_profile_is_private": false,
@@ -6347,7 +6344,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline": "31-12-2026",
             "deadline_in_months": 2
           },
@@ -8288,7 +8285,7 @@
       },
       "last_played_at": 1796257312913,
       "registered_at": 1462160899,
-      "last_online_at": 1798358379,
+      "last_online_at": 1798386484,
       "last_online_checked_at": 1798354572809,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198250732560",
       "steam_profile_is_private": false,
@@ -13903,7 +13900,7 @@
       },
       "last_played_at": 1796613831877,
       "registered_at": 1600605500,
-      "last_online_at": 1798343802,
+      "last_online_at": 1798386485,
       "last_online_checked_at": 1798354574229,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198224589020",
       "steam_profile_is_private": false,
@@ -14667,7 +14664,8 @@
           },
           "required_play_meta": {
             "requirements_met": false,
-            "deadline_in_months": 6
+            "deadline_in_months": 6,
+            "deadline": "30-3-2027"
           }
         },
         {
@@ -14829,9 +14827,6 @@
           "deleted_reason": "Accident",
           "had_winners": false
         }
-      ],
-      "warnings": [
-        "required_play_deadline_within_15_days"
       ]
     },
     "76561197962863579": {
@@ -16134,7 +16129,7 @@
       },
       "last_played_at": 1796529857380,
       "registered_at": 1406661474,
-      "last_online_at": 1798379374,
+      "last_online_at": 1798381676,
       "last_online_checked_at": 1798381045464,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198117650232",
       "steam_profile_is_private": false,
@@ -20545,8 +20540,9 @@
             "is_playtime_private": false,
             "last_checked": 1798350242880
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "additional_notes": "\"Welcome to the Wild\" achievement"
           }
@@ -23236,10 +23232,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review",
-        "required_play_deadline_within_15_days"
       ]
     },
     "76561198066598689": {
@@ -24068,7 +24060,7 @@
       },
       "last_played_at": 1796822170252,
       "registered_at": 1742791493,
-      "last_online_at": 1798371708,
+      "last_online_at": 1798386489,
       "last_online_checked_at": 1798354578000,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561199434715535",
       "steam_profile_is_private": false,
@@ -24093,8 +24085,9 @@
             "is_playtime_private": false,
             "last_checked": 1798351723181
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "deadline": "31-12-2026"
           }
@@ -24493,7 +24486,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           },
           "had_winners": true,
@@ -25311,7 +25304,6 @@
       ],
       "warnings": [
         "unplayed_required_play_giveaways",
-        "required_plays_need_review",
         "required_play_deadline_within_15_days"
       ]
     },
@@ -26086,7 +26078,7 @@
       },
       "last_played_at": 1794814480796,
       "registered_at": 1683235340,
-      "last_online_at": 1798377038,
+      "last_online_at": 1798386490,
       "last_online_checked_at": 1798354578950,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198159198291",
       "steam_profile_is_private": false,
@@ -27321,7 +27313,7 @@
         "has_missing_achievements_data": false
       },
       "registered_at": 1704450043,
-      "last_online_at": 1798324480,
+      "last_online_at": 1798386491,
       "last_online_checked_at": 1798354579904,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198036424003",
       "steam_profile_is_private": false,
@@ -27963,7 +27955,7 @@
       },
       "last_played_at": 1795332715231,
       "registered_at": 1426781554,
-      "last_online_at": 1798378613,
+      "last_online_at": 1798385225,
       "last_online_checked_at": 1798354580384,
       "steam_profile_is_private": false,
       "country_code": null,
@@ -30245,7 +30237,7 @@
       },
       "last_played_at": 1797996356529,
       "registered_at": 1767735036,
-      "last_online_at": 1798381045,
+      "last_online_at": 1798380175,
       "last_online_checked_at": 1798381045922,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198408001048",
       "steam_profile_is_private": false,
@@ -36832,7 +36824,7 @@
       },
       "last_played_at": 1795854883764,
       "registered_at": 1416691927,
-      "last_online_at": 1798381003,
+      "last_online_at": 1798380093,
       "last_online_checked_at": 1798354583237,
       "steam_profile_is_private": false,
       "country_code": null,
@@ -41479,7 +41471,7 @@
       },
       "last_played_at": 1796918372360,
       "registered_at": 1740325672,
-      "last_online_at": 1798381005,
+      "last_online_at": 1798385207,
       "last_online_checked_at": 1798354585114,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198066957402",
       "steam_profile_is_private": false,
@@ -43188,7 +43180,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 6
           },
           "had_winners": true,
@@ -43830,7 +43822,7 @@
       },
       "last_played_at": 1798266208752,
       "registered_at": 1718174609,
-      "last_online_at": 1798381005,
+      "last_online_at": 1798382866,
       "last_online_checked_at": 1798354585585,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561199644864244",
       "steam_profile_is_private": false,
@@ -47370,7 +47362,7 @@
         "has_missing_achievements_data": false
       },
       "registered_at": 1391665067,
-      "last_online_at": 1798381046,
+      "last_online_at": 1798383712,
       "last_online_checked_at": 1798381046388,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198082023389",
       "steam_profile_is_private": false,
@@ -49452,7 +49444,7 @@
       },
       "last_played_at": 1793693170245,
       "registered_at": 1454506455,
-      "last_online_at": 1798381008,
+      "last_online_at": 1798383394,
       "last_online_checked_at": 1798354587469,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561197984532155",
       "steam_profile_is_private": false,
@@ -51872,7 +51864,7 @@
       },
       "last_played_at": 1798350731403,
       "registered_at": 1466572312,
-      "last_online_at": 1798378415,
+      "last_online_at": 1798381048,
       "last_online_checked_at": 1798354588874,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561197981107149",
       "steam_profile_is_private": false,
@@ -53187,7 +53179,7 @@
       },
       "last_played_at": 1793864194913,
       "registered_at": 1399133452,
-      "last_online_at": 1798381010,
+      "last_online_at": 1798386501,
       "last_online_checked_at": 1798354589356,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198118726910",
       "steam_profile_is_private": false,
@@ -53456,7 +53448,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 4
           },
           "had_winners": true,
@@ -54525,7 +54517,7 @@
       },
       "last_played_at": 1794206677740,
       "registered_at": 1346711062,
-      "last_online_at": 1798369004,
+      "last_online_at": 1798384850,
       "last_online_checked_at": 1798354589821,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198019838591",
       "steam_profile_is_private": false,
@@ -63351,7 +63343,7 @@
         "has_missing_achievements_data": false
       },
       "registered_at": 1648316716,
-      "last_online_at": 1798374639,
+      "last_online_at": 1798386506,
       "last_online_checked_at": 1798354594588,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561199028503777",
       "steam_profile_is_private": false,
@@ -63567,7 +63559,7 @@
         "has_missing_achievements_data": true
       },
       "registered_at": 1404925351,
-      "last_online_at": 1798371238,
+      "last_online_at": 1798383497,
       "last_online_checked_at": 1798381046878,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198000608288",
       "steam_profile_is_private": false,
@@ -65570,7 +65562,7 @@
       },
       "last_played_at": 1798267443264,
       "registered_at": 1544272259,
-      "last_online_at": 1798381016,
+      "last_online_at": 1798382689,
       "last_online_checked_at": 1798354655725,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198234142828",
       "steam_profile_is_private": false,
@@ -65725,7 +65717,7 @@
           "name": "Gatekeeper",
           "link": "lUyTi/gatekeeper",
           "cv_status": "REDUCED_CV",
-          "entries": 32,
+          "entries": 34,
           "copies": 1,
           "created_timestamp": 1797840473,
           "end_timestamp": 1798430400,
@@ -65736,7 +65728,7 @@
           "name": "The Smurfs 2 - The Prisoner of the Gr...",
           "link": "7tQ9t/the-smurfs-2-the-prisoner-of-the-green-stone",
           "cv_status": "REDUCED_CV",
-          "entries": 62,
+          "entries": 64,
           "copies": 1,
           "created_timestamp": 1797903617,
           "end_timestamp": 1798516800,
@@ -65769,7 +65761,7 @@
           "name": "ODDADA",
           "link": "H5hJe/oddada",
           "cv_status": "REDUCED_CV",
-          "entries": 45,
+          "entries": 46,
           "copies": 1,
           "created_timestamp": 1798160052,
           "end_timestamp": 1798776000,
@@ -65780,7 +65772,7 @@
           "name": "Rogue Waters",
           "link": "we2Yh/rogue-waters",
           "cv_status": "REDUCED_CV",
-          "entries": 26,
+          "entries": 27,
           "copies": 2,
           "created_timestamp": 1798323371,
           "end_timestamp": 1798948800,
@@ -72964,7 +72956,7 @@
       },
       "last_played_at": 1797821790504,
       "registered_at": 1744926458,
-      "last_online_at": 1798378325,
+      "last_online_at": 1798382292,
       "last_online_checked_at": 1798354656671,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198143588240",
       "steam_profile_is_private": false,
@@ -73797,7 +73789,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           },
           "had_winners": true,
@@ -74083,7 +74075,7 @@
       },
       "last_played_at": 1796035396954,
       "registered_at": 1321200933,
-      "last_online_at": 1798368905,
+      "last_online_at": 1798386509,
       "last_online_checked_at": 1798354657621,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198035801987",
       "steam_profile_is_private": false,
@@ -77602,7 +77594,7 @@
       },
       "last_played_at": 1796918555461,
       "registered_at": 1396356781,
-      "last_online_at": 1798381020,
+      "last_online_at": 1798386511,
       "last_online_checked_at": 1798354659552,
       "steam_profile_is_private": false,
       "country_code": "gr",
@@ -80069,7 +80061,7 @@
         "shared_sent_count": 0,
         "shared_received_count": 0,
         "giveaways_created": 19,
-        "giveaways_with_no_entries": 3,
+        "giveaways_with_no_entries": 0,
         "last_giveaway_created_at": 1798111677,
         "last_giveaway_won_at": 1798069020,
         "first_seen_at": 1749671922,
@@ -80674,7 +80666,14 @@
           "end_timestamp": 1798380000,
           "required_play": false,
           "is_shared": false,
-          "had_winners": false
+          "had_winners": true,
+          "winners": [
+            {
+              "name": null,
+              "status": "awaiting_feedback",
+              "activated": false
+            }
+          ]
         },
         {
           "name": "Contraband Police",
@@ -80686,7 +80685,14 @@
           "end_timestamp": 1798380000,
           "required_play": false,
           "is_shared": false,
-          "had_winners": false
+          "had_winners": true,
+          "winners": [
+            {
+              "name": null,
+              "status": "awaiting_feedback",
+              "activated": false
+            }
+          ]
         },
         {
           "name": "Kena: Bridge of Spirits",
@@ -80698,7 +80704,14 @@
           "end_timestamp": 1798380000,
           "required_play": false,
           "is_shared": false,
-          "had_winners": false
+          "had_winners": true,
+          "winners": [
+            {
+              "name": null,
+              "status": "awaiting_feedback",
+              "activated": false
+            }
+          ]
         },
         {
           "name": "Megabonk",
@@ -81091,7 +81104,7 @@
       },
       "last_played_at": 1796256781727,
       "registered_at": 1468451334,
-      "last_online_at": 1798381047,
+      "last_online_at": 1798386512,
       "last_online_checked_at": 1798381047355,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561197975099685",
       "steam_profile_is_private": false,
@@ -82886,7 +82899,7 @@
       },
       "last_played_at": 1794121202694,
       "registered_at": 1429272664,
-      "last_online_at": 1798381022,
+      "last_online_at": 1798383423,
       "last_online_checked_at": 1798354660508,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561197994770037",
       "steam_profile_is_private": false,
@@ -84497,7 +84510,7 @@
           "name": "Hell is Us",
           "link": "sOQuX/hell-is-us",
           "cv_status": "FULL_CV",
-          "entries": 10,
+          "entries": 11,
           "copies": 1,
           "created_timestamp": 1798288924,
           "end_timestamp": 1798635900,
@@ -84508,7 +84521,7 @@
           "name": "Mixtape",
           "link": "37TMQ/mixtape",
           "cv_status": "FULL_CV",
-          "entries": 19,
+          "entries": 20,
           "copies": 1,
           "created_timestamp": 1798288140,
           "end_timestamp": 1798635900,
@@ -85682,7 +85695,7 @@
       },
       "last_played_at": 1796701548830,
       "registered_at": 1420146212,
-      "last_online_at": 1798381023,
+      "last_online_at": 1798386514,
       "last_online_checked_at": 1798354661973,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561197970969216",
       "steam_profile_is_private": false,
@@ -86403,7 +86416,7 @@
       },
       "last_played_at": 1797265046563,
       "registered_at": 1446802313,
-      "last_online_at": 1798381024,
+      "last_online_at": 1798380015,
       "last_online_checked_at": 1798354662447,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198061661987",
       "steam_profile_is_private": false,
@@ -91486,7 +91499,7 @@
       },
       "last_played_at": 1798267484037,
       "registered_at": 1641833598,
-      "last_online_at": 1798381025,
+      "last_online_at": 1798386515,
       "last_online_checked_at": 1798354663884,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198027595057",
       "steam_profile_is_private": false,
@@ -91625,8 +91638,9 @@
             "is_playtime_private": false,
             "last_checked": 1798351174369
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 6
           }
         },
@@ -93583,9 +93597,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review"
       ]
     },
     "76561197994025244": {
@@ -93629,7 +93640,7 @@
       },
       "last_played_at": 1798351259258,
       "registered_at": 1470063563,
-      "last_online_at": 1798376460,
+      "last_online_at": 1798384382,
       "last_online_checked_at": 1798354664385,
       "steam_profile_is_private": false,
       "country_code": null,
@@ -95352,7 +95363,7 @@
       },
       "last_played_at": 1797489374461,
       "registered_at": 1332784435,
-      "last_online_at": 1798372457,
+      "last_online_at": 1798384247,
       "last_online_checked_at": 1798354665368,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198048462370",
       "steam_profile_is_private": false,
@@ -98769,7 +98780,7 @@
       },
       "last_played_at": 1798266111916,
       "registered_at": 1769544921,
-      "last_online_at": 1798381027,
+      "last_online_at": 1798386517,
       "last_online_checked_at": 1798354665853,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198411996697",
       "steam_profile_is_private": false,
@@ -103475,8 +103486,9 @@
             "is_playtime_private": false,
             "last_checked": 1798352396472
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           }
         },
@@ -104903,7 +104915,7 @@
       },
       "last_played_at": 1797491355503,
       "registered_at": 1510302093,
-      "last_online_at": 1798379802,
+      "last_online_at": 1798386520,
       "last_online_checked_at": 1798354669135,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198001969728",
       "steam_profile_is_private": false,
@@ -105264,6 +105276,7 @@
           "i_played_bro": false,
           "required_play_meta": {
             "requirements_met": false,
+            "deadline": "30-3-2027",
             "deadline_in_months": 6
           },
           "had_winners": true,
@@ -105712,7 +105725,7 @@
         "has_missing_achievements_data": false
       },
       "registered_at": 1671939321,
-      "last_online_at": 1798378805,
+      "last_online_at": 1798386521,
       "last_online_checked_at": 1798354669603,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198061837588",
       "steam_profile_is_private": false,
@@ -106272,7 +106285,7 @@
       },
       "last_played_at": 1798087899970,
       "registered_at": 1720719560,
-      "last_online_at": 1798381032,
+      "last_online_at": 1798380190,
       "last_online_checked_at": 1798354670539,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198399974062",
       "steam_profile_is_private": false,
@@ -106861,7 +106874,7 @@
       },
       "last_played_at": 1797371700465,
       "registered_at": 1749495173,
-      "last_online_at": 1798378116,
+      "last_online_at": 1798384989,
       "last_online_checked_at": 1798354671005,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198118320246",
       "steam_profile_is_private": false,
@@ -111456,7 +111469,7 @@
       },
       "last_played_at": 1796112361965,
       "registered_at": 1367891169,
-      "last_online_at": 1798345316,
+      "last_online_at": 1798383974,
       "last_online_checked_at": 1798354674318,
       "steam_profile_is_private": false,
       "country_code": "us",
@@ -113417,7 +113430,7 @@
       },
       "last_played_at": 1798352036040,
       "registered_at": 1322064486,
-      "last_online_at": 1798356785,
+      "last_online_at": 1798383900,
       "last_online_checked_at": 1798354675277,
       "steam_profile_is_private": false,
       "country_code": "br",
@@ -113563,8 +113576,9 @@
             "is_playtime_private": false,
             "last_checked": 1798351979818
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 4
           }
         },
@@ -114828,9 +114842,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review"
       ]
     },
     "76561198140258141": {
@@ -115177,7 +115188,7 @@
           "name": "Queen's Domain",
           "link": "NLKvn/queens-domain",
           "cv_status": "FULL_CV",
-          "entries": 17,
+          "entries": 18,
           "copies": 1,
           "created_timestamp": 1798246051,
           "end_timestamp": 1798484400,
@@ -115377,7 +115388,7 @@
       },
       "last_played_at": 1795855287452,
       "registered_at": 1501332856,
-      "last_online_at": 1798378615,
+      "last_online_at": 1798384771,
       "last_online_checked_at": 1798354676710,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198070041813",
       "steam_profile_is_private": false,
@@ -116078,7 +116089,7 @@
       },
       "last_played_at": 1798180860014,
       "registered_at": 1465889473,
-      "last_online_at": 1798381038,
+      "last_online_at": 1798386528,
       "last_online_checked_at": 1798354677185,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198089973992",
       "steam_profile_is_private": false,
@@ -117940,7 +117951,7 @@
       },
       "last_played_at": 1797158324877,
       "registered_at": 1501184514,
-      "last_online_at": 1798379362,
+      "last_online_at": 1798386529,
       "last_online_checked_at": 1798354677639,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198129984336",
       "steam_profile_is_private": false,
@@ -117985,8 +117996,9 @@
             "is_playtime_private": false,
             "last_checked": 1798351474100
           },
+          "required_play_sheet_status": "yes",
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           }
         },
@@ -118318,9 +118330,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review"
       ]
     },
     "76561198080362358": {
@@ -121948,7 +121957,7 @@
           "is_shared": false,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "additional_notes": "\"Welcome to the Wild\" achievement"
           },
@@ -122660,7 +122669,7 @@
       },
       "last_played_at": 1798351565334,
       "registered_at": 1632496809,
-      "last_online_at": 1798381041,
+      "last_online_at": 1798386531,
       "last_online_checked_at": 1798354679976,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561199141726712",
       "steam_profile_is_private": false,
@@ -124537,7 +124546,7 @@
         "has_missing_achievements_data": false
       },
       "registered_at": 1401723483,
-      "last_online_at": 1798365678,
+      "last_online_at": 1798383180,
       "last_online_checked_at": 1798354680490,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198116836855",
       "steam_profile_is_private": false,
@@ -125655,7 +125664,7 @@
       },
       "last_played_at": 1796112673002,
       "registered_at": 1688511985,
-      "last_online_at": 1798381043,
+      "last_online_at": 1798386533,
       "last_online_checked_at": 1798354681909,
       "steam_profile_url": "https://steamcommunity.com/profiles/76561198101327606",
       "steam_profile_is_private": false,
@@ -126209,7 +126218,7 @@
       },
       "last_played_at": 1796703117871,
       "registered_at": 1375041567,
-      "last_online_at": 1798381044,
+      "last_online_at": 1798386533,
       "last_online_checked_at": 1798354682380,
       "steam_profile_is_private": false,
       "country_code": "nl",
