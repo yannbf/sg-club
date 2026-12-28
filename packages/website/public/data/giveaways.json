@@ -1,27 +1,6 @@
 {
-  "last_updated": "2026-12-28T03:17:13.231Z",
+  "last_updated": "2026-12-28T06:28:45.587Z",
   "giveaways": [
-    {
-      "id": "lUyTi",
-      "name": "Gatekeeper",
-      "points": 15,
-      "copies": 1,
-      "app_id": 2106670,
-      "package_id": null,
-      "link": "lUyTi/gatekeeper",
-      "created_timestamp": 1797840473,
-      "start_timestamp": 1797840473,
-      "end_timestamp": 1798430400,
-      "whitelist": true,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 37,
-      "creator": "76561198234142828",
-      "is_shared": true,
-      "cv_status": "REDUCED_CV",
-      "creator_username": "lockcjwen",
-      "deleted": false
-    },
     {
       "id": "cNJVp",
       "name": "MazM: Jekyll and Hyde",
@@ -92,7 +71,7 @@
       "end_timestamp": 1798484400,
       "group": true,
       "comment_count": 1,
-      "entry_count": 19,
+      "entry_count": 20,
       "creator": "76561198044300922",
       "cv_status": "FULL_CV",
       "creator_username": "Tiajma",
@@ -131,7 +110,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 64,
+      "entry_count": 66,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -307,9 +286,9 @@
       "start_timestamp": 1798417043,
       "end_timestamp": 1798642800,
       "group": true,
-      "comment_count": 6,
-      "entry_count": 8,
-      "creator": "Kris23",
+      "comment_count": 7,
+      "entry_count": 10,
+      "creator": "76561198041211962",
       "cv_status": "FULL_CV",
       "creator_username": "Kris23",
       "deleted": false
@@ -468,7 +447,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 33,
+      "entry_count": 34,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -531,6 +510,34 @@
       "creator": "76561197967055456",
       "cv_status": "FULL_CV",
       "creator_username": "Foxpile",
+      "deleted": false
+    },
+    {
+      "id": "lUyTi",
+      "name": "Gatekeeper",
+      "points": 15,
+      "copies": 1,
+      "app_id": 2106670,
+      "package_id": null,
+      "link": "lUyTi/gatekeeper",
+      "created_timestamp": 1797840473,
+      "start_timestamp": 1797840473,
+      "end_timestamp": 1798430400,
+      "whitelist": true,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 37,
+      "creator": "76561198234142828",
+      "is_shared": true,
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "REDUCED_CV",
+      "creator_username": "lockcjwen",
       "deleted": false
     },
     {
@@ -597,19 +604,19 @@
       "start_timestamp": 1798065335,
       "end_timestamp": 1798402440,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 2,
       "entry_count": 1,
       "creator": "76561198000608288",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198089693705",
+          "status": "received",
+          "winner_username": "VinroyIsViral"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "LinustheBold",
-      "deleted": false
+      "creator_username": "LinustheBold"
     },
     {
       "id": "lOLyP",
@@ -1729,7 +1736,7 @@
           "winner_username": "Naviis"
         }
       ],
-      "cv_status": "REDUCED_CV",
+      "cv_status": "FULL_CV",
       "creator_username": "Metalhead8489"
     },
     {
@@ -7088,7 +7095,7 @@
           "winner_username": "Dreamson"
         }
       ],
-      "cv_status": "REDUCED_CV",
+      "cv_status": "FULL_CV",
       "creator_username": "lockcjwen"
     },
     {
