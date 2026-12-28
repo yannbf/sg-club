@@ -9,7 +9,6 @@ import { beatenWinKey } from '../types/beaten'
 import type { IpbDiscordData, IpbDiscordWinEntry } from '@/types/ipb-discord'
 import { ipbDiscordWinKey } from '../types/ipb-discord'
 import { isCountedGiveaway } from './events'
-import { isConfirmedPlayed } from './play-status'
 import { buildGameDataIndex, findGameData, type GameDataIndex } from './chart-data'
 
 /**
@@ -109,7 +108,7 @@ export interface PlayRequiredRow {
   /**
    * Submitted-vs-verified status for the "I Play Bro" tab. Play Required and
    * I Play Bro are separate verifications — this is set independently of
-   * `attestation.confirmed`, which also covers Play Required sign-off:
+   * `attestation.requirementsMet` (Play Required sign-off):
    *  - `verified`: `won.i_played_bro` is set.
    *  - `submitted`: not verified, but a submission entry exists (`discord`
    *    is set, regardless of `source`).
@@ -134,10 +133,9 @@ export interface PlayRequiredRow {
     lastChecked?: number
   }
   attestation: {
-    /** Mod sign-off — isConfirmedPlayed(win). */
-    confirmed: boolean
     iPlayedBro: boolean
     requiredPlay: boolean
+    /** Only Play Required sign-off counts here, even when IPB is verified. */
     requirementsMet: boolean
     deadline?: string
     deadlineInMonths?: number
@@ -270,7 +268,7 @@ export type IpbCardId = 'all' | 'pending_verification' | 'verified' | 'not_appli
  * reads NO or NA and no sign-off exists.
  */
 export function isPrNotApplicable(row: PlayRequiredRow): boolean {
-  return !row.attestation.confirmed && (row.prSheetStatus === 'no' || row.prSheetStatus === 'na')
+  return !row.attestation.requirementsMet && (row.prSheetStatus === 'no' || row.prSheetStatus === 'na')
 }
 
 export function matchesPrCard(row: PlayRequiredRow, card: PrCardId): boolean {
@@ -280,11 +278,11 @@ export function matchesPrCard(row: PlayRequiredRow, card: PrCardId): boolean {
     case 'not_in_sheet':
       return !row.prRegistered
     case 'signed_off':
-      return row.attestation.confirmed
+      return row.attestation.requirementsMet
     case 'not_applicable':
       return isPrNotApplicable(row)
     case 'pending_verification':
-      return !row.attestation.confirmed && row.prRegistered && !isPrNotApplicable(row)
+      return !row.attestation.requirementsMet && row.prRegistered && !isPrNotApplicable(row)
   }
 }
 
@@ -499,7 +497,6 @@ export function buildPlayRequiredRows(params: {
         play?.achievements_percentage,
       )
 
-      const confirmed = isConfirmedPlayed(won)
       const ipbStatus: PlayRequiredRow['ipbStatus'] = won.i_played_bro
         ? 'verified'
         : won.ipb_sheet_status === 'no' || won.ipb_sheet_status === 'na'
@@ -552,10 +549,9 @@ export function buildPlayRequiredRows(params: {
             }
           : {},
         attestation: {
-          confirmed,
           iPlayedBro: Boolean(won.i_played_bro),
           requiredPlay: Boolean(won.required_play),
-          requirementsMet: Boolean(won.required_play_meta?.requirements_met),
+          requirementsMet: won.required_play_sheet_status === 'yes' || Boolean(won.required_play_meta?.requirements_met),
           deadline: won.required_play_meta?.deadline,
           deadlineInMonths: won.required_play_meta?.deadline_in_months,
         },
@@ -597,7 +593,7 @@ export function summarizeRows(rows: PlayRequiredRow[]): PlayRequiredSummary {
   for (const row of rows) {
     if (row.isPlayRequired) totalRequiredPlay++
     if (row.attestation.iPlayedBro) totalIPlayedBro++
-    if (row.attestation.confirmed) signedOff++
+    if (row.attestation.requirementsMet) signedOff++
     else if (isPrNotApplicable(row)) notApplicable++
     else if (row.prRegistered) pendingVerification++
     if (row.beaten.verdict === 'no_data' || row.beaten.verdict === 'no_marker') noData++
@@ -704,7 +700,7 @@ function overrideMatchesRow(row: PlayRequiredRow, type: VerifyOverrideType, stat
   if (state === 'not_applicable') {
     return type === 'play_required' ? isPrNotApplicable(row) : row.ipbStatus === 'not_applicable'
   }
-  const verified = type === 'play_required' ? row.attestation.confirmed : row.ipbStatus === 'verified'
+  const verified = type === 'play_required' ? row.attestation.requirementsMet : row.ipbStatus === 'verified'
   return verified === (state === 'verified')
 }
 
@@ -735,7 +731,7 @@ export function pruneVerifyOverrides(
 }
 
 /**
- * Applies `overrides` on top of `rows`, flipping `attestation.confirmed` /
+ * Applies `overrides` on top of `rows`, flipping `attestation.requirementsMet` /
  * `ipbStatus` (and therefore every badge/filter/summary derived from them)
  * exactly like a successful `/api/verify` call does — refresh and in-session
  * behave identically because both go through this function.
@@ -759,7 +755,7 @@ export function applyVerifyOverrides(
       const notApplicable = prOverride.state === 'not_applicable'
       next = {
         ...next,
-        attestation: { ...next.attestation, confirmed: verified },
+        attestation: { ...next.attestation, requirementsMet: verified },
         prRegistered: verified || notApplicable ? true : next.prRegistered,
         prSheetStatus: verified ? 'yes' : notApplicable ? 'na' : null,
       }

@@ -459,14 +459,11 @@ function SignOffCell({ row, pendingSync }: { row: PlayRequiredRow; pendingSync?:
       : `Marked ${row.prSheetStatus === 'no' ? 'NO' : 'NA'} in the sheet`
     return <Tooltip content={tooltip}>{badge}</Tooltip>
   }
-  if (attestation.confirmed) {
-    const parts: string[] = []
-    if (attestation.iPlayedBro) parts.push('I played, bro')
-    if (attestation.requirementsMet) parts.push('play requirement met')
+  if (attestation.requirementsMet) {
     const badge = (
       <Badge variant="success" size="sm">
         <ShieldCheck className="h-3 w-3" />
-        Verified{parts.length > 0 ? ` — ${parts.join(', ')}` : ''}
+        Verified — play requirement met
       </Badge>
     )
     return pendingSync ? <Tooltip content={pendingSyncTooltip(pendingSync)}>{badge}</Tooltip> : badge
@@ -619,13 +616,13 @@ function PlayRequiredSignOffColumn({
       <SignOffCell row={row} pendingSync={pendingSync === 'registered' ? undefined : pendingSync} />
       {notApplicable ? (
         <ReopenControl row={row} type="play_required" state={verifyOrUnverifyState} onAction={onAction} />
-      ) : row.game.unreleased && !row.attestation.confirmed ? (
+      ) : row.game.unreleased && !row.attestation.requirementsMet ? (
         <UnreleasedVerifyNote />
       ) : (
         <VerifiedControls
           row={row}
           type="play_required"
-          isVerified={row.attestation.confirmed}
+          isVerified={row.attestation.requirementsMet}
           state={verifyOrUnverifyState}
           onAction={onAction}
         />
@@ -832,7 +829,7 @@ function searchMatches(row: PlayRequiredRow, term: string): boolean {
 }
 
 function isRowVerified(row: PlayRequiredRow, type: 'ipb' | 'play_required'): boolean {
-  return type === 'play_required' ? row.attestation.confirmed : row.ipbStatus === 'verified'
+  return type === 'play_required' ? row.attestation.requirementsMet : row.ipbStatus === 'verified'
 }
 
 interface TabVisibility {
@@ -1216,7 +1213,7 @@ function sortValue(row: PlayRequiredRow, key: SortKey): number | string | null {
     case 'beaten':
       return BEATEN_VERDICT_ORDER.indexOf(row.beaten.verdict)
     case 'signoff':
-      return row.attestation.confirmed ? 1 : 0
+      return row.attestation.requirementsMet ? 1 : 0
     case 'status':
       return IPB_STATUS_ORDER.indexOf(row.ipbStatus)
   }

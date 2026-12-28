@@ -45,7 +45,6 @@ function makeRow(overrides: Partial<PlayRequiredRow> = {}): PlayRequiredRow {
     ipbStatus: 'not_submitted',
     steam: {},
     attestation: {
-      confirmed: false,
       iPlayedBro: false,
       requiredPlay: true,
       requirementsMet: false,
@@ -101,13 +100,13 @@ describe('applyVerifyOverrides', () => {
     expect(applyVerifyOverrides(rows, {})).toBe(rows)
   })
 
-  it('flips attestation.confirmed for a play_required override', () => {
+  it('flips attestation.requirementsMet for a play_required override', () => {
     const row = makeRow()
     const overrides: VerifyOverrideMap = {
       [verifyOverrideKey(row.key, 'play_required')]: { state: 'verified', at: new Date().toISOString() },
     }
     const [next] = applyVerifyOverrides([row], overrides)
-    expect(next.attestation.confirmed).toBe(true)
+    expect(next.attestation.requirementsMet).toBe(true)
   })
 
   it('flips ipbStatus to verified for an ipb override, and back to submitted/not_submitted on unverify', () => {
@@ -134,14 +133,14 @@ describe('applyVerifyOverrides', () => {
     expect(nextWithoutDiscord2.ipbStatus).toBe('not_submitted')
   })
 
-  it('sets prRegistered for a registered override, without touching attestation.confirmed', () => {
+  it('sets prRegistered for a registered override, without touching attestation.requirementsMet', () => {
     const row = makeRow({ prRegistered: false })
     const overrides: VerifyOverrideMap = {
       [verifyOverrideKey(row.key, 'play_required')]: { state: 'registered', at: new Date().toISOString() },
     }
     const [next] = applyVerifyOverrides([row], overrides)
     expect(next.prRegistered).toBe(true)
-    expect(next.attestation.confirmed).toBe(false)
+    expect(next.attestation.requirementsMet).toBe(false)
   })
 
   it('a verified play_required override also implies prRegistered', () => {
@@ -151,13 +150,13 @@ describe('applyVerifyOverrides', () => {
     }
     const [next] = applyVerifyOverrides([row], overrides)
     expect(next.prRegistered).toBe(true)
-    expect(next.attestation.confirmed).toBe(true)
+    expect(next.attestation.requirementsMet).toBe(true)
   })
 })
 
 describe('pruneVerifyOverrides', () => {
   it('drops an override once the row already agrees with it', () => {
-    const row = makeRow({ attestation: { ...makeRow().attestation, confirmed: true } })
+    const row = makeRow({ attestation: { ...makeRow().attestation, requirementsMet: true } })
     const overrides: VerifyOverrideMap = {
       [verifyOverrideKey(row.key, 'play_required')]: { state: 'verified', at: new Date().toISOString() },
     }
@@ -165,7 +164,7 @@ describe('pruneVerifyOverrides', () => {
   })
 
   it('keeps an override the row still disagrees with', () => {
-    const row = makeRow() // attestation.confirmed: false
+    const row = makeRow() // attestation.requirementsMet: false
     const overrides: VerifyOverrideMap = {
       [verifyOverrideKey(row.key, 'play_required')]: { state: 'verified', at: new Date().toISOString() },
     }
@@ -265,6 +264,38 @@ function makeGiveaway(overrides: Partial<Giveaway> = {}): Giveaway {
 }
 
 describe('buildPlayRequiredRows — ipbStatus', () => {
+  it('keeps a registered PR pending after IPB sign-off', () => {
+    const giveaway = makeGiveaway({ app_id: 1 })
+    const user = makeUser({
+      giveaways_won: [
+        {
+          name: 'Game',
+          link: giveaway.link,
+          cv_status: 'FULL_CV',
+          status: 'won',
+          end_timestamp: 0,
+          required_play: true,
+          required_play_meta: { requirements_met: false },
+          i_played_bro: true,
+          ipb_sheet_status: 'yes',
+        },
+      ],
+    })
+    const [row] = buildPlayRequiredRows({
+      memberUsers: [user],
+      exMemberUsers: [],
+      giveaways: [giveaway],
+      gameData: [],
+      beatenGames: null,
+    })
+
+    expect(row.type).toBe('both')
+    expect(row.ipbStatus).toBe('verified')
+    expect(matchesPrCard(row, 'pending_verification')).toBe(true)
+    expect(matchesPrCard(row, 'signed_off')).toBe(false)
+    expect(summarizeRows([row])).toMatchObject({ pendingVerification: 1, signedOff: 0 })
+  })
+
   it('is "submitted", not "verified", for a Play Required sign-off with no i_played_bro', () => {
     const giveaway = makeGiveaway({ app_id: 1 })
     const user = makeUser({
@@ -302,7 +333,7 @@ describe('buildPlayRequiredRows — ipbStatus', () => {
     })
 
     expect(rows).toHaveLength(1)
-    expect(rows[0].attestation.confirmed).toBe(true)
+    expect(rows[0].attestation.requirementsMet).toBe(true)
     expect(rows[0].ipbStatus).toBe('submitted')
   })
 
@@ -463,7 +494,7 @@ describe('not applicable', () => {
     expect(isPrNotApplicable(makeRow({ prSheetStatus: null }))).toBe(false)
     expect(
       isPrNotApplicable(
-        makeRow({ prSheetStatus: 'na', attestation: { ...makeRow().attestation, confirmed: true } }),
+        makeRow({ prSheetStatus: 'na', attestation: { ...makeRow().attestation, requirementsMet: true } }),
       ),
     ).toBe(false)
   })
@@ -508,7 +539,7 @@ describe('not applicable', () => {
       [verifyOverrideKey(row.key, 'ipb')]: { state: 'not_applicable', at: 'x' },
     }
     const [na] = applyVerifyOverrides([row], overrides)
-    expect(na.attestation.confirmed).toBe(false)
+    expect(na.attestation.requirementsMet).toBe(false)
     expect(na.prRegistered).toBe(true)
     expect(na.prSheetStatus).toBe('na')
     expect(na.ipbStatus).toBe('not_applicable')
