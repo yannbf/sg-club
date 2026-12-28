@@ -1,44 +1,6 @@
 {
-  "last_updated": "2026-12-27T20:54:20.764Z",
+  "last_updated": "2026-12-28T03:17:13.231Z",
   "giveaways": [
-    {
-      "id": "tMAxX",
-      "name": "REPLACED",
-      "points": 20,
-      "copies": 1,
-      "app_id": 1663850,
-      "package_id": null,
-      "link": "tMAxX/replaced",
-      "created_timestamp": 1798158326,
-      "start_timestamp": 1798158326,
-      "end_timestamp": 1798424280,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 14,
-      "creator": "76561198832209109",
-      "cv_status": "FULL_CV",
-      "creator_username": "Slenderpoop00",
-      "deleted": false
-    },
-    {
-      "id": "xm9U1",
-      "name": "Tiny Bookshop",
-      "points": 20,
-      "copies": 1,
-      "app_id": 2133760,
-      "package_id": null,
-      "link": "xm9U1/tiny-bookshop",
-      "created_timestamp": 1798158324,
-      "start_timestamp": 1798158324,
-      "end_timestamp": 1798424280,
-      "group": true,
-      "comment_count": 0,
-      "entry_count": 9,
-      "creator": "76561198832209109",
-      "cv_status": "FULL_CV",
-      "creator_username": "Slenderpoop00",
-      "deleted": false
-    },
     {
       "id": "lUyTi",
       "name": "Gatekeeper",
@@ -53,7 +15,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 35,
+      "entry_count": 37,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -73,7 +35,7 @@
       "end_timestamp": 1798462800,
       "group": true,
       "comment_count": 0,
-      "entry_count": 2,
+      "entry_count": 3,
       "creator": "76561198025798123",
       "cv_status": "FULL_CV",
       "creator_username": "axlnase",
@@ -130,7 +92,7 @@
       "end_timestamp": 1798484400,
       "group": true,
       "comment_count": 1,
-      "entry_count": 18,
+      "entry_count": 19,
       "creator": "76561198044300922",
       "cv_status": "FULL_CV",
       "creator_username": "Tiajma",
@@ -249,7 +211,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 29,
+      "entry_count": 31,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -289,7 +251,7 @@
       "region_restricted": true,
       "group": true,
       "comment_count": 2,
-      "entry_count": 15,
+      "entry_count": 16,
       "creator": "76561197989397004",
       "cv_status": "FULL_CV",
       "creator_username": "Noodles91",
@@ -334,6 +296,25 @@
       "deleted": false
     },
     {
+      "id": "eq2hv",
+      "name": "Dispatch",
+      "points": 30,
+      "copies": 1,
+      "app_id": 2592160,
+      "package_id": null,
+      "link": "eq2hv/dispatch",
+      "created_timestamp": 1798417043,
+      "start_timestamp": 1798417043,
+      "end_timestamp": 1798642800,
+      "group": true,
+      "comment_count": 6,
+      "entry_count": 8,
+      "creator": "Kris23",
+      "cv_status": "FULL_CV",
+      "creator_username": "Kris23",
+      "deleted": false
+    },
+    {
       "id": "PkSna",
       "name": "Station to Station",
       "points": 18,
@@ -347,7 +328,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 19,
+      "entry_count": 20,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -405,8 +386,8 @@
       "start_timestamp": 1798398414,
       "end_timestamp": 1798722000,
       "group": true,
-      "comment_count": 3,
-      "entry_count": 7,
+      "comment_count": 4,
+      "entry_count": 20,
       "creator": "76561198051248084",
       "required_play": true,
       "cv_status": "FULL_CV",
@@ -466,7 +447,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 47,
+      "entry_count": 49,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -487,7 +468,7 @@
       "whitelist": true,
       "group": true,
       "comment_count": 0,
-      "entry_count": 30,
+      "entry_count": 33,
       "creator": "76561198234142828",
       "is_shared": true,
       "cv_status": "REDUCED_CV",
@@ -553,6 +534,58 @@
       "deleted": false
     },
     {
+      "id": "tMAxX",
+      "name": "REPLACED",
+      "points": 20,
+      "copies": 1,
+      "app_id": 1663850,
+      "package_id": null,
+      "link": "tMAxX/replaced",
+      "created_timestamp": 1798158326,
+      "start_timestamp": 1798158326,
+      "end_timestamp": 1798424280,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 14,
+      "creator": "76561198832209109",
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "Slenderpoop00",
+      "deleted": false
+    },
+    {
+      "id": "xm9U1",
+      "name": "Tiny Bookshop",
+      "points": 20,
+      "copies": 1,
+      "app_id": 2133760,
+      "package_id": null,
+      "link": "xm9U1/tiny-bookshop",
+      "created_timestamp": 1798158324,
+      "start_timestamp": 1798158324,
+      "end_timestamp": 1798424280,
+      "group": true,
+      "comment_count": 0,
+      "entry_count": 9,
+      "creator": "76561198832209109",
+      "hasWinners": true,
+      "winners": [
+        {
+          "name": null,
+          "status": "awaiting_feedback"
+        }
+      ],
+      "cv_status": "FULL_CV",
+      "creator_username": "Slenderpoop00",
+      "deleted": false
+    },
+    {
       "id": "tgQBp",
       "name": "Dying Light 2 Stay Human: Reloaded Ed...",
       "points": 50,
@@ -596,13 +629,13 @@
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198048238310",
+          "status": "received",
+          "winner_username": "TheGr3atUnknown"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "MikeWithAnI",
-      "deleted": false
+      "creator_username": "MikeWithAnI"
     },
     {
       "id": "Igos8",
@@ -616,19 +649,19 @@
       "start_timestamp": 1798111675,
       "end_timestamp": 1798380000,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 7,
       "creator": "76561198452519450",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198411996697",
+          "status": "received",
+          "winner_username": "RaitorHaitor"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "MikeWithAnI",
-      "deleted": false
+      "creator_username": "MikeWithAnI"
     },
     {
       "id": "CjSoh",
@@ -642,19 +675,19 @@
       "start_timestamp": 1798111672,
       "end_timestamp": 1798380000,
       "group": true,
-      "comment_count": 0,
+      "comment_count": 1,
       "entry_count": 13,
       "creator": "76561198452519450",
       "hasWinners": true,
       "winners": [
         {
-          "name": null,
-          "status": "awaiting_feedback"
+          "name": "76561198051248084",
+          "status": "received",
+          "winner_username": "Eindirk"
         }
       ],
       "cv_status": "FULL_CV",
-      "creator_username": "MikeWithAnI",
-      "deleted": false
+      "creator_username": "MikeWithAnI"
     },
     {
       "id": "F3c0P",
