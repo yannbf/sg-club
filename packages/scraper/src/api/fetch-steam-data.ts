@@ -111,7 +111,9 @@ export class SteamGameChecker {
           const errorType = String(payload.playerstats.error)
           const err = new Error('Steam API request failed: ' + errorType)
 
-          if (errorType.includes('Requested app has no stats')) {
+          if (errorType === 'Internal server error' && response.status !== 429) {
+            err.name = 'SteamInternalError'
+          } else if (errorType.includes('Requested app has no stats')) {
             err.name = 'NoStatsError'
           } else if (errorType.includes('Profile is not public')) {
             err.name = 'ProfileNotPublicError'
@@ -530,6 +532,32 @@ export class SteamGameChecker {
     }
   }
 
+  // Some games without achievements return a playerstats "Internal server
+  // error". Require independent store evidence before using playtime alone.
+  // Never cache a player failure as a game-wide no-stats result.
+  private async storeListsNoAchievements(appId: number): Promise<boolean> {
+    try {
+      const response = await fetch(
+        `https://store.steampowered.com/api/appdetails?appids=${appId}&l=english&cc=us`,
+        { signal: AbortSignal.timeout(10_000) },
+      )
+      if (!response.ok) return false
+      const entry = ((await response.json()) as SteamAppDetailsResponse)[appId]
+      const game = entry?.data
+      const steamAchievementsCategory = 22
+      return Boolean(
+        entry?.success &&
+        game?.type === 'game' &&
+        game.steam_appid === appId &&
+        game.categories?.length &&
+        game.categories.every(({ id }) => Number.isInteger(id) && id !== steamAchievementsCategory) &&
+        (game.achievements === undefined || game.achievements.total === 0),
+      )
+    } catch {
+      return false
+    }
+  }
+
   /**
    * Compute play data across one or more game apps and SUM it into a single
    * result. For a single-game giveaway this is just that game; for a
@@ -570,7 +598,18 @@ export class SteamGameChecker {
         ownedAny = true
         totalPlaytime += playtime
 
-        const achievements = await this.getPlayerAchievements(steamId, appId)
+        const achievements = await this.getPlayerAchievements(steamId, appId).catch(async (error) => {
+          if (
+            !multi &&
+            error instanceof Error &&
+            error.name === 'SteamInternalError' &&
+            (await this.storeListsNoAchievements(appId))
+          ) {
+            console.log(`Steam Store lists no achievements for app ${appId}, using library playtime`)
+            return null
+          }
+          throw error
+        })
         if (achievements) {
           anyStats = true
           entryUnlocked = achievements.filter((a) => a.achieved === 1).length

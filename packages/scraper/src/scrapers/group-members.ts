@@ -579,6 +579,27 @@ export function shouldFetchWin(won: WonGame, mode: PlaytimeMode): boolean {
   return Date.now() - lastChecked >= REFRESH_AFTER_MS
 }
 
+/** Exclude recent wins and giveaways Steam cannot identify from the backlog. */
+export function countStaleWins(
+  users: Map<string, User>,
+  giveaways: Map<string, Giveaway>,
+  now: number,
+): number {
+  const cutoff = now - 7 * 86_400_000
+  let stale = 0
+  for (const user of users.values()) {
+    if (!user.steam_id || user.steam_id.startsWith('username:')) continue
+    for (const win of user.giveaways_won ?? []) {
+      const ga = giveaways.get(win.link)
+      if (win.unreleased || ga?.deleted || (!ga?.app_id && !ga?.package_id)) continue
+      if (win.end_timestamp * 1000 < cutoff && (win.steam_play_data?.last_checked ?? 0) < cutoff) {
+        stale++
+      }
+    }
+  }
+  return stale
+}
+
 /**
  * Does this snapshot actually prove the member touched the game?
  *
@@ -656,7 +677,11 @@ export function mergePlayData(
   if (!previous) return fresh
   const prev = previous
 
-  if (!hasPlayEvidence(prev)) {
+  // A recorded achievement total matters even before the first unlock.
+  // Let the normal merge below retain it on a playtime-only refresh.
+  const missingAchievements =
+    prev.achievements_total > 0 && fresh.no_stats_reason === 'no_steam_stats'
+  if (!hasPlayEvidence(prev) && !missingAchievements) {
     const provesLibraryState = prev.owned || prev.achievements_total > 0
     if (provesLibraryState && UNREADABLE_REASONS.has(fresh.no_stats_reason)) {
       return keepPrevious(prev)
@@ -665,7 +690,7 @@ export function mergePlayData(
   }
 
   // The fresh pull can't see the library — keep everything we already knew.
-  if (!hasPlayEvidence(fresh)) return keepPrevious(prev)
+  if (!hasPlayEvidence(fresh) && !missingAchievements) return keepPrevious(prev)
 
   // Both readable: floor each metric at its high-water mark. Playtime can only
   // grow in reality, so a drop means a partial read, not a member un-playing.
@@ -735,9 +760,7 @@ export function mergePlayData(
  *
  * Steam pulls are budgeted, so most wins are not refetched on a given run;
  * sweeping all of them keeps one definition of "played" across the dataset
- * instead of leaving untouched wins on whatever rule was current when they
- * were last fetched. Wins with no stats stay `never_played` — there is nothing
- * to measure.
+ * including games that expose playtime but no achievement stats.
  */
 export function applyPlayedThresholds(
   users: Map<string, User>,
@@ -765,7 +788,8 @@ export function applyPlayedThresholds(
   for (const user of users.values()) {
     for (const won of user.giveaways_won ?? []) {
       const play = won.steam_play_data
-      if (!play || play.has_no_available_stats) continue
+      if (!play) continue
+      if (play.has_no_available_stats && play.no_stats_reason !== 'no_steam_stats') continue
       const neverPlayed = !isGamePlayed(play, hltbByLink.get(won.link))
       if (play.never_played !== neverPlayed) {
         play.never_played = neverPlayed
@@ -1661,6 +1685,12 @@ export class SteamGiftsUserFetcher {
     console.log(`  • Wins deferred:      ${steamSkippedCount}`)
     console.log(`  • No stats available: ${noStatsAvailableCount}`)
     console.log(`  • Errors:             ${steamErrorCount}`)
+    const stale = countStaleWins(users, giveawayByLink, Date.now())
+    if (steamErrorCount || stale) {
+      console.warn(
+        `::warning title=Steam playtime::${steamErrorCount} lookup errors, ${stale} released wins missing a check for over 7 days`,
+      )
+    }
   }
 
   public async enrichUsersWithGiveaways(

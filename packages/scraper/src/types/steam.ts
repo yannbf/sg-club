@@ -76,6 +76,8 @@ export interface SteamAppDetailsData {
   type: string
   name: string
   steam_appid: number
+  categories?: { id: number }[]
+  achievements?: { total: number }
   // Present for DLC entries — points at the base game.
   fullgame?: {
     appid?: string | number

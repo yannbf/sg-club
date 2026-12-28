@@ -7378,7 +7378,7 @@
         "average_achievements_percentage": 36,
         "real_total_achievements_percentage": 50,
         "real_average_achievements_percentage": 41,
-        "has_missing_achievements_data": false
+        "has_missing_achievements_data": true
       },
       "last_played_at": 1794551986976,
       "registered_at": 1387216989,
@@ -7554,7 +7554,9 @@
             "achievements_percentage": 0,
             "never_played": true,
             "is_playtime_private": false,
-            "last_checked": 1791186200642
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466336699
           }
         },
         {
@@ -8260,7 +8262,7 @@
           "is_shared": true,
           "i_played_bro": false,
           "required_play_meta": {
-            "requirements_met": true,
+            "requirements_met": false,
             "deadline_in_months": 2
           },
           "had_winners": true,
@@ -12164,9 +12166,10 @@
             "last_checked": 1798430789617
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 3,
             "additional_notes": "Alea Iacta Est, The Fires of Raven, or Liberator of Rubicon achievement"
           }
@@ -13881,10 +13884,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review",
-        "required_play_deadline_expired"
       ]
     },
     "76561198224589020": {
@@ -18123,7 +18122,7 @@
         "average_achievements_percentage": 23,
         "real_total_achievements_percentage": 24,
         "real_average_achievements_percentage": 23,
-        "has_missing_achievements_data": false
+        "has_missing_achievements_data": true
       },
       "last_played_at": 1795597169788,
       "registered_at": 1723026742,
@@ -18498,7 +18497,9 @@
             "achievements_percentage": 0,
             "never_played": true,
             "is_playtime_private": false,
-            "last_checked": 1791184736427
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466339465
           }
         },
         {
@@ -43947,7 +43948,7 @@
             "achievements_unlocked": 0,
             "achievements_total": 0,
             "achievements_percentage": 0,
-            "never_played": false,
+            "never_played": true,
             "is_playtime_private": false,
             "has_no_available_stats": true,
             "no_stats_reason": "no_steam_stats",
@@ -44171,7 +44172,9 @@
             "achievements_percentage": 0,
             "never_played": true,
             "is_playtime_private": false,
-            "last_checked": 1791185122119
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466341786
           }
         },
         {
@@ -44319,7 +44322,7 @@
             "achievements_unlocked": 0,
             "achievements_total": 0,
             "achievements_percentage": 0,
-            "never_played": true,
+            "never_played": false,
             "is_playtime_private": false,
             "has_no_available_stats": true,
             "no_stats_reason": "no_steam_stats",
@@ -63901,7 +63904,9 @@
             "achievements_percentage": 0,
             "never_played": false,
             "is_playtime_private": false,
-            "last_checked": 1791185067004
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466356062
           }
         },
         {
@@ -75389,7 +75394,7 @@
           "cv_status": "FULL_CV",
           "status": "received",
           "end_timestamp": 1751297280,
-          "required_play": false,
+          "required_play": true,
           "is_shared": false,
           "steam_play_data": {
             "owned": true,
@@ -75403,7 +75408,12 @@
             "last_checked": 1798429478804
           },
           "ipb_sheet_status": "yes",
-          "i_played_bro": true
+          "required_play_sheet_status": "yes",
+          "i_played_bro": true,
+          "required_play_meta": {
+            "requirements_met": true,
+            "deadline_in_months": 2
+          }
         },
         {
           "name": "Blood Nova",
@@ -86204,7 +86214,9 @@
             "achievements_percentage": 0,
             "never_played": false,
             "is_playtime_private": false,
-            "last_checked": 1791185282027
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466357831
           },
           "ipb_sheet_status": "yes",
           "i_played_bro": true
@@ -97162,7 +97174,7 @@
             "achievements_unlocked": 0,
             "achievements_total": 0,
             "achievements_percentage": 0,
-            "never_played": true,
+            "never_played": false,
             "is_playtime_private": false,
             "has_no_available_stats": true,
             "no_stats_reason": "no_steam_stats",
@@ -98974,7 +98986,7 @@
         "average_achievements_percentage": 29,
         "real_total_achievements_percentage": 23,
         "real_average_achievements_percentage": 26,
-        "has_missing_achievements_data": false
+        "has_missing_achievements_data": true
       },
       "last_played_at": 1798428968633,
       "registered_at": 1769544921,
@@ -99235,7 +99247,20 @@
           "status": "received",
           "end_timestamp": 1793980740,
           "required_play": false,
-          "is_shared": false
+          "is_shared": false,
+          "steam_play_data": {
+            "owned": true,
+            "playtime_minutes": 0,
+            "playtime_formatted": "0 minutes",
+            "achievements_unlocked": 0,
+            "achievements_total": 0,
+            "achievements_percentage": 0,
+            "never_played": true,
+            "is_playtime_private": false,
+            "has_no_available_stats": true,
+            "no_stats_reason": "no_steam_stats",
+            "last_checked": 1798466359744
+          }
         },
         {
           "name": "REKA",
@@ -99276,7 +99301,9 @@
             "is_playtime_private": false,
             "last_checked": 1798428919733
           },
+          "ipb_sheet_status": "yes",
           "required_play_sheet_status": "yes",
+          "i_played_bro": true,
           "required_play_meta": {
             "requirements_met": true,
             "deadline_in_months": 2
@@ -99302,9 +99329,10 @@
             "last_checked": 1798428920953
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           }
         },
@@ -99570,9 +99598,10 @@
             "last_checked": 1798428936869
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "additional_notes": "\"Terra Firma\" achievement"
           }
@@ -100864,13 +100893,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "unplayed_required_play_giveaways",
-        "illegal_entered_any_giveaways",
-        "required_plays_need_review",
-        "required_play_deadline_within_15_days",
-        "required_play_deadline_expired"
       ]
     },
     "76561198075742770": {
@@ -107162,9 +107184,10 @@
             "last_checked": 1798431108709
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "deadline": "31-12-2026",
             "additional_notes": "Make it off the first planet"
@@ -108244,10 +108267,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review",
-        "required_play_deadline_within_15_days"
       ]
     },
     "76561198081010034": {
@@ -110263,7 +110282,7 @@
           "is_shared": false,
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline": "31-12-2026",
             "deadline_in_months": 2,
             "additional_notes": "Make it off the first planet"
@@ -112797,7 +112816,7 @@
           "is_shared": false,
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 4,
             "additional_notes": "Beat the main story"
           },
@@ -115413,9 +115432,10 @@
             "last_checked": 1798431103395
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 4,
             "additional_notes": "Beat the main story"
           }
@@ -115602,9 +115622,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review"
       ]
     },
     "76561198070041813": {
@@ -117406,7 +117423,7 @@
           "is_shared": false,
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 3,
             "additional_notes": "Alea Iacta Est, The Fires of Raven, or Liberator of Rubicon achievement"
           },
@@ -122266,7 +122283,7 @@
           "is_shared": false,
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2,
             "additional_notes": "\"Terra Firma\" achievement"
           },
@@ -126019,9 +126036,10 @@
             "last_checked": 1798429809340
           },
           "ipb_sheet_status": "yes",
+          "required_play_sheet_status": "yes",
           "i_played_bro": true,
           "required_play_meta": {
-            "requirements_met": false,
+            "requirements_met": true,
             "deadline_in_months": 2
           }
         },
@@ -126123,7 +126141,7 @@
             "achievements_unlocked": 0,
             "achievements_total": 0,
             "achievements_percentage": 0,
-            "never_played": false,
+            "never_played": true,
             "is_playtime_private": false,
             "has_no_available_stats": true,
             "no_stats_reason": "no_steam_stats",
@@ -126459,10 +126477,6 @@
             }
           ]
         }
-      ],
-      "warnings": [
-        "required_plays_need_review",
-        "required_play_deadline_within_15_days"
       ]
     },
     "76561198049128535": {

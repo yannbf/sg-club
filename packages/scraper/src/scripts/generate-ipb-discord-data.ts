@@ -47,6 +47,9 @@ const GUILD_ID = '1385346341848350810'
 const IPB_CHANNEL_ID = '1511044179910856977'
 /** Meta threads in the forum that are not play-verification submissions. */
 const EXCLUDED_THREAD_IDS = new Set([
+  '1585583607332737024', // The Invincible [non-TGC gift]
+  '1585293572146724884', // SILENT HILL 2 [NOT TGC Giveaways]
+  '1558175442471624845', // #Off topic -- all the playtime 2026
   '1511044651703074857', // "I Play, Bro Archive" — pinned index thread
 ])
 const DISCORD_REQUEST_DELAY_MS = 300

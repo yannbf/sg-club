@@ -113,16 +113,18 @@ function cvToneClass(cvStatus: 'FULL_CV' | 'REDUCED_CV' | 'NO_CV'): string {
 /** Renders a wrapped, comma-separated list of member usernames, or a muted fallback when empty. */
 function MemberList({
   steamIds,
+  staleSince,
   users,
   emptyLabel,
 }: {
   steamIds: string[]
+  staleSince: (id: string) => number | undefined
   users: UserLookup
   emptyLabel: string
 }) {
   const resolved = steamIds
-    .map((id) => users[id])
-    .filter((u): u is UserLookup[string] => Boolean(u))
+    .filter((id) => users[id])
+    .map((id) => ({ ...users[id], stale: staleSince(id) }))
     .sort((a, b) => a.username.localeCompare(b.username, undefined, { sensitivity: 'base' }))
 
   if (resolved.length === 0) {
@@ -139,6 +141,11 @@ function MemberList({
           >
             {user.username}
           </UserLink>
+          {user.stale && (
+            <span className="text-subtle">
+              {' '}(stale since {new Date(user.stale * 1000).toISOString().slice(0, 10)})
+            </span>
+          )}
           {index < resolved.length - 1 && (
             <span className="text-subtle">,</span>
           )}
@@ -279,6 +286,7 @@ function GameInsightsPopover({
               <div className="mt-1 max-h-72 overflow-y-auto">
                 <MemberList
                   steamIds={insight.owners}
+                  staleSince={(id) => insights?.stale_members?.[id]?.library_since}
                   users={users}
                   emptyLabel="Nobody owns this yet"
                 />
@@ -292,6 +300,7 @@ function GameInsightsPopover({
               <div className="mt-1 max-h-72 overflow-y-auto">
                 <MemberList
                   steamIds={insight.wanters}
+                  staleSince={(id) => insights?.stale_members?.[id]?.wishlist_since}
                   users={users}
                   emptyLabel="Nobody wants this yet"
                 />
@@ -299,9 +308,10 @@ function GameInsightsPopover({
             </div>
             {totalMembers != null && (
               <p className="text-[10px] leading-snug text-subtle">
-                Based on public Steam data: {ownsTotal}/{totalMembers} members
-                share their library, {wantsTotal}/{totalMembers} their
-                wishlist. The {'❤'} wisher count on the card shows the higher
+                Includes library data for {ownsTotal}/{totalMembers} members and
+                wishlist data for {wantsTotal}/{totalMembers}.{' '}
+                {insights?.stale_members && 'Stale entries show the last known Steam data. '}
+                The {'❤'} wisher count on the card shows the higher
                 of the SteamGifts group wishlist (updated biweekly) and the
                 Steam wishlists above.
               </p>

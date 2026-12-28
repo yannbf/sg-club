@@ -307,6 +307,47 @@ describe('getGamePlayData', () => {
     ).rejects.toThrow()
   })
 
+  const internalError = () =>
+    json({ playerstats: { error: 'Internal server error', success: false } }, 500)
+
+  it('uses library minutes when the store independently lists no achievements', async () => {
+    stubFetch({
+      GetOwnedGames: () => owned([{ appid: 10, playtime_forever: 300 }]),
+      GetPlayerAchievements: internalError,
+      appdetails: () => json({
+        10: { success: true, data: { type: 'game', steam_appid: 10, categories: [{ id: 2 }] } },
+      }),
+    })
+    expect(await settle(newChecker().getGamePlayData('1', 10))).toMatchObject({
+      owned: true, playtime_minutes: 300, no_stats_reason: 'no_steam_stats',
+    })
+  })
+
+  it.each([
+    { categories: [{ id: 22 }] },
+    { categories: [{ id: 2 }], achievements: { total: 8 } },
+    { categories: [] },
+    {},
+  ])('keeps an internal error when store metadata is inconclusive or contradicts it: %j', async extra => {
+    stubFetch({
+      GetOwnedGames: () => owned([{ appid: 10, playtime_forever: 300 }]),
+      GetPlayerAchievements: internalError,
+      appdetails: () => json({
+        10: { success: true, data: { type: 'game', steam_appid: 10, ...extra } },
+      }),
+    })
+    await expect(settle(newChecker().getGamePlayData('1', 10))).rejects.toThrow('Internal server error')
+  })
+
+  it('propagates the original failure when the store is unavailable', async () => {
+    stubFetch({
+      GetOwnedGames: () => owned([{ appid: 10, playtime_forever: 300 }]),
+      GetPlayerAchievements: internalError,
+      appdetails: () => new Response('', { status: 503 }),
+    })
+    await expect(settle(newChecker().getGamePlayData('1', 10))).rejects.toThrow('Internal server error')
+  })
+
   it('still reports owned playtime for a game with no achievement stats', async () => {
     stubFetch({
       GetOwnedGames: () => owned([{ appid: 10, playtime_forever: 300 }]),

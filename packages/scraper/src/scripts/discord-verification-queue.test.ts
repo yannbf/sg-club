@@ -7,7 +7,7 @@ function row(overrides: {
   isPlayRequired?: boolean
   isIpb?: boolean
   prRegistered?: boolean
-  confirmed?: boolean
+  requirementsMet?: boolean
   verdict?: PlayRequiredRow['beaten']['verdict']
   isLikely?: boolean
   ipbStatus?: PlayRequiredRow['ipbStatus']
@@ -18,7 +18,7 @@ function row(overrides: {
     isIpb: overrides.isIpb ?? false,
     prRegistered: overrides.prRegistered ?? true,
     prSheetStatus: null,
-    attestation: { confirmed: overrides.confirmed ?? false },
+    attestation: { requirementsMet: overrides.requirementsMet ?? false },
     beaten: { verdict: overrides.verdict ?? 'not_beaten' },
     likelyBeaten: { isLikely: overrides.isLikely ?? false },
     ipbStatus: overrides.ipbStatus ?? 'not_submitted',
@@ -39,7 +39,7 @@ describe('countVerificationQueue', () => {
       row({ isPlayRequired: true, verdict: 'beaten_verified' }),
       row({ isPlayRequired: true, verdict: 'no_marker', isLikely: true }),
       row({ isPlayRequired: true, verdict: 'not_beaten' }),
-      row({ isPlayRequired: true, verdict: 'beaten_verified', confirmed: true }),
+      row({ isPlayRequired: true, verdict: 'beaten_verified', requirementsMet: true }),
     ])
     expect(counts.pendingLikelyBeaten).toBe(2)
   })

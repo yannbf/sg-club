@@ -15,6 +15,8 @@ import {
   hasPlaytimeBaseline,
   shouldFetchWin,
   oldestPendingCheck,
+  countStaleWins,
+  applyPlayedThresholds,
 } from './group-members'
 import type { User, GamePrice, Giveaway } from '../types/steamgifts'
 
@@ -26,6 +28,7 @@ describe('SteamGiftsUserFetcher', () => {
     {
       name: 'Game A',
       app_id: 1,
+      hltb_main_story_hours: 4,
       price_usd_full: 1000,
       price_usd_reduced: 500,
     },
@@ -88,6 +91,16 @@ describe('SteamGiftsUserFetcher', () => {
       if (name.includes('user_entries.json')) return JSON.stringify({})
       return JSON.stringify([])
     })
+  })
+
+  it('scores playtime against story length when the game exposes no achievements', () => {
+    const play = {
+      playtime_minutes: 60, achievements_total: 0, achievements_unlocked: 0,
+      never_played: true, has_no_available_stats: true, no_stats_reason: 'no_steam_stats',
+    }
+    const user = { giveaways_won: [{ link: 'abc/a', steam_play_data: play }] } as User
+    expect(applyPlayedThresholds(new Map([['u', user]]), mockGiveaways)).toBe(1)
+    expect(play.never_played).toBe(false)
   })
 
   describe('calculateStats', () => {
@@ -597,6 +610,20 @@ describe('mergePlayData', () => {
       no_stats_reason: 'package_delisted' as const,
     }
 
+    it('retains the achievement total on a library-only update before the first unlock', () => {
+      const merged = mergePlayData(ownedUnplayed, {
+        ...ownedUnplayed,
+        achievements_total: 0,
+        playtime_minutes: 240,
+        playtime_formatted: '4 hours',
+        has_no_available_stats: true,
+        no_stats_reason: 'no_steam_stats',
+      })
+      expect(merged.achievements_total).toBe(48)
+      expect(merged.playtime_minutes).toBe(240)
+      expect(merged.never_played).toBe(true)
+    })
+
     it('survives an unreadable library', () => {
       const merged = mergePlayData(ownedUnplayed, libraryUnreadable)
       expect(merged.owned).toBe(true)
@@ -954,6 +981,19 @@ describe('oldestPendingCheck', () => {
         ? {}
         : { steam_play_data: { last_checked: lastChecked } }),
     }) as any
+
+  it('counts only overdue, identifiable, released wins in health warnings', () => {
+    const now = Date.now()
+    const user = {
+      steam_id: '1',
+      giveaways_won: [
+        win('abc/a', now - 8 * 24 * HOUR), win('def/b'), win('ghi/c'),
+        win('abc/a', now), { ...win('def/b'), unreleased: true },
+        { ...win('abc/a'), end_timestamp: now / 1000 },
+      ],
+    } as User
+    expect(countStaleWins(new Map([['u', user]]), giveawayByLink, now)).toBe(2)
+  })
 
   it('reports the stalest pending win, not the freshest', () => {
     const stalest = Date.now() - 3 * 24 * HOUR
