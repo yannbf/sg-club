@@ -139,6 +139,7 @@ function fmtDay(unixSeconds: number): string {
   return new Date(unixSeconds * 1000).toLocaleDateString('en-GB', {
     day: 'numeric',
     month: 'short',
+    timeZone: 'UTC',
   })
 }
 
@@ -567,6 +568,7 @@ function LeaderboardRow({
   totalAchievements,
   isCompletion = false,
   minPlaytime = 0,
+  requireWindowPlay = false,
   requireReview = false,
   goalAchievement,
 }: {
@@ -575,6 +577,7 @@ function LeaderboardRow({
   totalAchievements: number
   isCompletion?: boolean
   minPlaytime?: number
+  requireWindowPlay?: boolean
   requireReview?: boolean
   /** Single-achievement-goal challenges: shows unlocked/not-yet, not a 100% bar. */
   goalAchievement?: ChallengeData['goalAchievement']
@@ -684,9 +687,11 @@ function LeaderboardRow({
                 {goalAchievement ? 'Goal unlocked' : '100%'} ·{' '}
                 {playtimeLeft > 0
                   ? `${fmtMinutes(playtimeLeft)} more play to qualify`
-                  : requireReview && !p.wrote_review
-                    ? 'leave a Steam review to qualify'
-                    : 'qualifying…'}
+                  : requireWindowPlay && !p.meets_playtime
+                    ? 'play during the challenge to qualify'
+                    : requireReview && !p.wrote_review
+                      ? 'leave a Steam review to qualify'
+                      : 'qualifying…'}
               </span>
             ) : p.story_after_deadline ? (
               <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[var(--accent-rose)]">
@@ -880,12 +885,13 @@ function GameSpotlight({
   appId,
   gameName,
   game,
+  storeUrl = `https://store.steampowered.com/app/${appId}/`,
 }: {
   appId: number
   gameName: string
   game?: GameData | null
+  storeUrl?: string
 }) {
-  const storeUrl = `https://store.steampowered.com/app/${appId}/`
   const headerUrl = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/header.jpg`
   const hltb = game?.hltb_main_story_hours ?? null
   const priceCents = game?.price_usd_full ?? null
@@ -995,6 +1001,7 @@ export default function ChallengeClient({
               appId={meta.appId}
               gameName={meta.gameName}
               game={game}
+              storeUrl={meta.websiteUrl ?? undefined}
             />
           )}
 
@@ -1054,6 +1061,7 @@ export default function ChallengeClient({
   // `minPlaytimeMinutes` of play logged during the challenge window.
   const isCompletion = data.winType === 'completion'
   const minPlaytime = data.minPlaytimeMinutes ?? 0
+  const requireWindowPlay = data.requireWindowPlay ?? false
   const requireReview = data.requireReview ?? false
   // Tiered completion challenge (e.g. Bloody Spell): clearing the story
   // achievement wins the lower prize tier, full completion the upper one.
@@ -1200,7 +1208,12 @@ export default function ChallengeClient({
       )}
 
       {/* Game spotlight — links to the Steam store page */}
-      <GameSpotlight appId={data.appId} gameName={data.gameName} game={game} />
+      <GameSpotlight
+        appId={data.appId}
+        gameName={data.gameName}
+        game={game}
+        storeUrl={meta.websiteUrl ?? undefined}
+      />
 
       {/* Win-condition callout */}
       {isCompletion ? (
@@ -1224,9 +1237,11 @@ export default function ChallengeClient({
               <h2 className="text-base font-semibold text-foreground">
                 {hasGoal
                   ? `Unlock “${data.goalAchievement!.displayName}”${
-                      minPlaytime > 0
-                        ? ` + play over ${fmtMinutes(minPlaytime)}`
-                        : ''
+                      requireWindowPlay
+                        ? ' + play during the challenge'
+                        : minPlaytime > 0
+                          ? ` + play over ${fmtMinutes(minPlaytime)}`
+                          : ''
                     }${requireReview ? ' + leave a Steam review' : ''}`
                   : tiered
                     ? `Clear the story — or go for all ${requiredAchievements} achievements${
@@ -1252,7 +1267,7 @@ export default function ChallengeClient({
                 <span className="font-medium text-foreground">
                   Every participant
                 </span>{' '}
-                wins who unlocks{' '}
+                who unlocks{' '}
                 <span className="font-medium text-foreground">
                   “{data.goalAchievement!.displayName}”
                 </span>
@@ -1262,7 +1277,7 @@ export default function ChallengeClient({
                     <span className="font-medium text-foreground">and</span>{' '}
                     logs over {fmtMinutes(minPlaytime)} of play
                   </>
-                ) : null}
+                ) : requireWindowPlay ? ' and plays during the challenge' : null}
                 {requireReview ? (
                   <>
                     {' '}
@@ -1270,10 +1285,11 @@ export default function ChallengeClient({
                     leaves a Steam review
                   </>
                 ) : null}
+                {' completes the challenge'}
                 {deadlineDisplay
-                  ? ` by the end of ${fmtDay(deadlineDisplay)} (UTC)`
+                  ? ` through ${fmtDay(deadlineDisplay)} (UTC)`
                   : ''}
-                . Unlocking it before the challenge counts too.
+                . Unlocking the achievement before the challenge counts too.
               </p>
             ) : tiered ? (
               <p className="text-sm text-muted-foreground">
@@ -1497,6 +1513,9 @@ export default function ChallengeClient({
                       {fmtDay(data.startTimestamp)}). Some members started the
                       game earlier — the hours they&apos;d already logged before
                       the challenge are shown in parentheses.
+                      {requireWindowPlay && (
+                        <> Steam’s recent minutes can include earlier sessions. Qualification uses dated Steam play or achievement activity.</>
+                      )}
                     </p>
                   }
                 >
@@ -1520,6 +1539,7 @@ export default function ChallengeClient({
                   totalAchievements={data.totalAchievements}
                   isCompletion={isCompletion}
                   minPlaytime={minPlaytime}
+                  requireWindowPlay={requireWindowPlay}
                   requireReview={requireReview}
                   goalAchievement={hasGoal ? data.goalAchievement : undefined}
                 />

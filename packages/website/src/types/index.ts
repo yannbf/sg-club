@@ -548,6 +548,8 @@ export interface ChallengeData {
   deadline?: number | null
   /** Completion challenges: minutes of challenge-window playtime required to win. */
   minPlaytimeMinutes?: number
+  /** Completion challenges: requires Steam evidence of play during the window. */
+  requireWindowPlay?: boolean
   /** Completion challenges: winning also requires a public Steam review. */
   requireReview?: boolean
   /**

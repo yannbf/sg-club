@@ -109,6 +109,8 @@ interface CompletionWin {
   deadline: number
   /** Minutes of challenge-window playtime required to win (0/omitted = none). */
   minPlaytimeMinutes?: number
+  /** Requires Steam evidence of play during the window without a duration floor. */
+  requireWindowPlay?: boolean
   /** Winning also requires a public Steam review of the game. */
   requireReview?: boolean
   /**
@@ -322,6 +324,25 @@ const CHALLENGES: ChallengeConfig[] = [
       },
     },
   },
+  {
+    slug: 'gaming-challenge-8-detective-grimoire',
+    dataSlug: 'detective_grimoire',
+    appId: 272600,
+    gameName: 'Detective Grimoire',
+    startTimestamp: Date.UTC(2027, 0, 1) / 1000,
+    roster: 'fixed',
+    win: {
+      type: 'completion',
+      deadline: Date.UTC(2027, 0, 24) / 1000,
+      requireWindowPlay: true,
+      requireReview: true,
+      goalAchievement: {
+        apiname: 'NICE_HAT',
+        displayName: 'Nice Hat',
+        description: 'Complete the game',
+      },
+    },
+  },
 ]
 
 interface Member {
@@ -418,7 +439,7 @@ async function getPlayerSummary(
 async function getOwnedGame(
   steamId: string,
   appId: number,
-): Promise<{ owned: boolean; total: number; twoWeeks: number }> {
+): Promise<{ owned: boolean; total: number; twoWeeks: number; lastPlayed?: number }> {
   // Without skip_unvetted_apps=false Steam omits apps it hasn't vetted — a
   // challenge game can be one of them, and the participant reads as not owning
   // it however long they play.
@@ -432,6 +453,7 @@ async function getOwnedGame(
       owned: true,
       total: game.playtime_forever ?? 0,
       twoWeeks: game.playtime_2weeks ?? 0,
+      lastPlayed: game.rtime_last_played,
     }
   } catch {
     return { owned: false, total: 0, twoWeeks: 0 }
@@ -707,6 +729,7 @@ type PlayerProgress = Awaited<ReturnType<typeof fetchPlayer>> & {
    * so the prior row's verdict is the answer. Never written to the output rows.
    */
   carried_is_complete?: boolean
+  carried_window_play?: boolean
 }
 
 /** Achievement-challenge win view (Hero + item-discovery milestones). */
@@ -811,12 +834,19 @@ export function completionWinFields(
   // separately (`completed_after_deadline`) and never become winners. A missing
   // timestamp (offline unlocks) is given the benefit of the doubt.
   const completedAfterDeadline = Boolean(
-    isComplete && completedAt != null && completedAt > win.deadline,
+    isComplete && completedAt != null && completedAt >= win.deadline,
   )
-  // No floor (0/omitted) means playtime never gates the win — a member who
-  // completed the game before the challenge shouldn't need to re-play it.
+  // Recent minutes can include time before the challenge. A Steam session or
+  // achievement timestamp proves the member played during the actual window.
+  const isInWindow = (timestamp: number) =>
+    timestamp >= start && timestamp < win.deadline
+  const meetsWindowPlay =
+    !win.requireWindowPlay ||
+    p.carried_window_play === true ||
+    isInWindow(p.game.lastPlayed ?? 0) ||
+    p.achieved.some((a) => isInWindow(a.unlocktime))
   const meetsPlaytime =
-    minPlaytime === 0 || playtimeChallengeMinutes > minPlaytime
+    meetsWindowPlay && (minPlaytime === 0 || playtimeChallengeMinutes > minPlaytime)
   const meetsReview = !win.requireReview || wroteReview
   const completionQualifies =
     isComplete && meetsPlaytime && meetsReview && !completedAfterDeadline
@@ -925,6 +955,8 @@ export function carryPriorProgress(
     reseed(a.apiname, a.unlocktime)
   if (config.win.type === 'completion') {
     const { goalAchievement, storyAchievement } = config.win
+    if (config.win.requireWindowPlay && priorP.meets_playtime)
+      p.carried_window_play = true
     if (goalAchievement && priorP.is_complete)
       reseed(goalAchievement.apiname, priorP.completed_at ?? 0)
     if (storyAchievement && priorP.story_unlocked)
@@ -977,6 +1009,7 @@ function hasUnseededBaseline(priorRow: Record<string, any>): boolean {
  *
  *  - Sign-up preview: everything played so far is pre-challenge, so the current
  *    total — exact once the real challenge starts.
+ *  - Steam last played before the start: the full total is pre-challenge.
  *  - Seeded within 14 days of the start: `total − twoWeeks`, the play before the
  *    recent window, which the two-week figure still reaches back to the start of.
  *  - Seeded later: the two-week window no longer covers the start, so
@@ -995,6 +1028,8 @@ export function resolveBaseline(
     !hasUnseededBaseline(priorRow)
   )
     return priorRow.baseline_playtime_minutes
+  const lastPlayed = p.game.lastPlayed ?? 0
+  if (lastPlayed > 0 && lastPlayed < opts.startTimestamp) return p.game.total
   const seededLate =
     opts.nowSeconds - opts.startTimestamp > BASELINE_SEED_WINDOW_SECONDS
   if (seededLate && p.achievements_before_challenge <= 0) return 0
@@ -1551,6 +1586,7 @@ async function generateChallenge(config: ChallengeConfig): Promise<void> {
   } else {
     output.deadline = config.win.deadline
     output.minPlaytimeMinutes = config.win.minPlaytimeMinutes ?? 0
+    if (config.win.requireWindowPlay) output.requireWindowPlay = true
     output.requireReview = config.win.requireReview ?? false
     output.winnerUnlocktime =
       (firstWinner as { qualified_at?: number | null; completed_at?: number | null })

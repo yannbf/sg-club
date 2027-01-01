@@ -165,6 +165,7 @@ export default async function Image(props: {
     : await loadImage(event.bannerUrl ?? event.imageUrl)
   const poster = appId
     ? await firstImage([
+        event.imageUrl?.startsWith('/') ? event.imageUrl : undefined,
         steamCdn(appId, 'library_600x900.jpg'),
         steamAsset(appId, 'library_600x900.jpg'),
         event.bannerUrl,

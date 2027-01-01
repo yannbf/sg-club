@@ -450,6 +450,31 @@ describe('completionWinFields (goalAchievement)', () => {
     expect('win_tier' in out).toBe(false)
     expect('story_unlocked' in out).toBe(false)
   })
+
+  it.each([
+    [GOAL_START - 1, false],
+    [GOAL_START, true],
+    [GOAL_DEADLINE - 1, true],
+    [GOAL_DEADLINE, false],
+  ])('uses the Steam session at %s to check window play (qualifies: %s)', (lastPlayed, qualifies) => {
+    const p = player({
+      game: { owned: true, total: 300, twoWeeks: 300, lastPlayed },
+      achieved: [{ apiname: GOAL, unlocktime: GOAL_START - 86400 }],
+      achievements_unlocked_total: 1,
+    })
+    const config = goalConfig({ requireWindowPlay: true })
+    expect(completionWinFields(p, config, 300, true).is_winner).toBe(qualifies)
+  })
+
+  it('accepts an in-window unlock as evidence of play', () => {
+    const p = player({
+      achieved: [{ apiname: GOAL, unlocktime: GOAL_START + 500 }],
+      achievements_unlocked_total: 1,
+    })
+    const config = goalConfig({ requireWindowPlay: true })
+    expect(completionWinFields(p, config, 0, true).is_winner).toBe(true)
+    expect(completionWinFields(p, config, 0, false).is_winner).toBe(false)
+  })
 })
 
 /** What a fresh pull looks like when Steam hides the member's library. */
@@ -462,6 +487,17 @@ const hiddenPull = () =>
 
 describe('carryPriorProgress', () => {
   const GOAL_AT = 1791049400
+
+  it('keeps recorded window play when Steam later hides the library', () => {
+    const p = hiddenPull()
+    const config = goalConfig({ requireWindowPlay: true })
+    carryPriorProgress(p, {
+      meets_playtime: true,
+      is_complete: true,
+      completed_at: GOAL_START - 86400,
+    }, config)
+    expect(completionWinFields(p, config, 0, true).is_winner).toBe(true)
+  })
 
   // A persisted row that already lost the win: the goal sits in
   // challenge_achievements but completion was recomputed from a hidden pull.
@@ -682,6 +718,11 @@ describe('resolveBaseline', () => {
 
   it('seeds total minus two weeks when first seen within 14 days of the start', () => {
     expect(resolveBaseline(pull(), undefined, opts(NOW_EARLY))).toBe(800)
+  })
+
+  it('keeps all recent minutes out of the window when Steam last played before the start', () => {
+    const p = pull({ game: { owned: true, total: 900, twoWeeks: 100, lastPlayed: START - 1 } })
+    expect(resolveBaseline(p, undefined, opts(NOW_EARLY))).toBe(900)
   })
 
   it('seeds 0 when first seen later and no achievement predates the start', () => {

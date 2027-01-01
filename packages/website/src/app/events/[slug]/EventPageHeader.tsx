@@ -153,6 +153,7 @@ function formatRange(start: number | null, end: number | null): string {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
+    timeZone: 'UTC',
   }
   const startStr = new Date(start * 1000).toLocaleDateString('en-GB', opts)
   if (!end) return `Started ${startStr}`

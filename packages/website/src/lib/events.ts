@@ -457,10 +457,63 @@ export const CHALLENGE_EVENTS: EventMeta[] = [
     startTimestamp: Date.UTC(2026, 10, 1) / 1000,
     endTimestamp: Date.UTC(2026, 11, 1) / 1000,
   },
+  {
+    slug: 'gaming-challenge-8-detective-grimoire',
+    name: 'Gaming Challenge #8 — Detective Grimoire',
+    tagline: 'Case File #008 · The January Challenge',
+    description:
+      'A new mystery awaits, detectives! This January, head into the swamp with Detective Grimoire, gather clues and uncover the truth.\n\n' +
+      'Everyone is welcome, including members who already own or have played the game. If you need a copy, request one when you sign up on Discord. Registration closes December 31, 2026.\n\n' +
+      'Play Detective Grimoire during the challenge, unlock the “Nice Hat” Steam achievement and leave a Steam review with your verdict.\n\n' +
+      'On January 23, we’ll hold a prize draw among all participants. The winner can choose both The Mermaid Mask and Tangle Tower or a €10 Steam Gift Card. Thanks to igni for donating copies of the game!',
+    websiteUrl: 'https://store.steampowered.com/app/272600/Detective_Grimoire/',
+    kind: 'challenge',
+    monthly: false,
+    accent: 'var(--accent-purple)',
+    emoji: '🕵️',
+    imageUrl: '/events/game_challenge_8.jpg',
+    bannerUrl: '/events/game_challenge_8.jpg',
+    challengeSlug: 'detective_grimoire',
+    appId: 272600,
+    gameName: 'Detective Grimoire',
+    startTimestamp: Date.UTC(2027, 0, 1) / 1000,
+    endTimestamp: Date.UTC(2027, 0, 24) / 1000,
+  },
 ]
 
 /** Standalone, non-giveaway "link" events (e.g. the anniversary train). */
 export const SPECIAL_EVENTS: EventMeta[] = [
+  {
+    slug: 'cozy-event-2027',
+    name: 'TGC Cozy Event',
+    tagline: 'The most relaxing event of the year',
+    description:
+      'After a busy December, come and unwind in our little cozy town. Every TGC member is welcome. Join any activity you like, whenever you like, with no participation requirements.',
+    websiteUrl: 'https://tgc-cozy.lovable.app/',
+    linkLabel: 'Open the TGC Cozy app',
+    kind: 'special',
+    monthly: true,
+    accent: 'var(--accent-orange)',
+    emoji: '🎣',
+    imageUrl: '/events/cozy-event-2027.jpg',
+    bannerUrl: '/events/cozy-event-2027.jpg',
+    startTimestamp: Date.UTC(2027, 0, 1) / 1000,
+    endTimestamp: Date.UTC(2027, 0, 30, 23, 59, 59) / 1000,
+    howToTitle: 'Things to do in town',
+    howToContribute: [
+      '🎣 Fishing — Catch some fish and enjoy the lake.',
+      '🍳 Cooking — Put on your chef hat and cook something delicious.',
+      '🌱 Farming — Plant, grow and harvest your crops.',
+      '🎰 Gambling — Try your luck and see what fortune has in store.',
+    ],
+    rewardRule:
+      'We’ll host giveaways throughout the event. Use your in-game Coins or collect achievements to earn prizes.',
+    finale: {
+      label: 'January 30',
+      subtitle: 'Join the other participants for a party to wrap up the event.',
+      note: 'Bring your fishing rod or your favorite silly costume and come celebrate with the club.',
+    },
+  },
   {
     slug: 'secret-santa-2026',
     name: 'TGC Secret Santa',

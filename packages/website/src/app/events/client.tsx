@@ -18,7 +18,7 @@ import { cn } from '@/lib/cn'
 
 function formatRange(start: number | null, end: number | null): string {
   if (!start) return 'Dates TBD'
-  const opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short' }
+  const opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short', timeZone: 'UTC' }
   const startDate = new Date(start * 1000)
   const startStr = startDate.toLocaleDateString('en-GB', {
     ...opts,
@@ -26,7 +26,7 @@ function formatRange(start: number | null, end: number | null): string {
   })
   if (!end) return `Started ${startStr}`
   const endDate = new Date(end * 1000)
-  const sameYear = startDate.getFullYear() === endDate.getFullYear()
+  const sameYear = startDate.getUTCFullYear() === endDate.getUTCFullYear()
   return `${startDate.toLocaleDateString('en-GB', sameYear ? opts : { ...opts, year: 'numeric' })} – ${endDate.toLocaleDateString('en-GB', { ...opts, year: 'numeric' })}`
 }
 
