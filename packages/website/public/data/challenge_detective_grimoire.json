@@ -5,7 +5,7 @@
   "winType": "completion",
   "startTimestamp": 1798761600,
   "totalAchievements": 9,
-  "generatedAt": 1798877507627,
+  "generatedAt": 1798903411748,
   "challengeOver": false,
   "winnerUsername": "Thexder",
   "participants": [
@@ -578,6 +578,94 @@
       "is_winner": true
     },
     {
+      "username": "Patzl",
+      "sg_username": "Patzl",
+      "steam_id": "76561198079289651",
+      "avatar_url": "https://avatars.steamstatic.com/76df5e07be5a7739d68a033489bfa1bc0cfa9598_medium.jpg",
+      "profile_url": "https://steamcommunity.com/profiles/76561198079289651",
+      "is_guest": false,
+      "owned": true,
+      "stats_available": true,
+      "wrote_review": true,
+      "review_voted_up": true,
+      "review_timestamp": 0,
+      "review_recommendationid": "245264852",
+      "review_url": "https://steamcommunity.com/profiles/76561198079289651/recommended/272600",
+      "playtime_total_minutes": 148,
+      "playtime_2weeks_minutes": 148,
+      "baseline_playtime_minutes": 0,
+      "playtime_challenge_minutes": 148,
+      "achievements_total": 9,
+      "achievements_unlocked_total": 9,
+      "achievements_before_challenge": 0,
+      "achievements_since_baseline": 9,
+      "challenge_achievements": [
+        {
+          "apiname": "LETS_GET_STARTED",
+          "displayName": "Let's Get Started",
+          "description": "Examine the crime scene",
+          "unlocktime": 1798894661
+        },
+        {
+          "apiname": "BOGGYS_FAN_CLUB",
+          "displayName": "Boggy's Fan Club",
+          "description": "Examine all the Boggy merchandise",
+          "unlocktime": 1798896420
+        },
+        {
+          "apiname": "HAUNT_THE_SWAMP",
+          "displayName": "Haunt the Swamp",
+          "description": "Draw a cute ghost in your notebook",
+          "unlocktime": 1798896465
+        },
+        {
+          "apiname": "MYSTERY_FOR_TOMORROW",
+          "displayName": "Mystery For Tomorrow",
+          "description": "Read the letters on Remington's desk",
+          "unlocktime": 1798896716
+        },
+        {
+          "apiname": "INTRUDER_ALERT",
+          "displayName": "Intruder Alert",
+          "description": "Get inside the tent",
+          "unlocktime": 1798898268
+        },
+        {
+          "apiname": "WHO_IS_THAT_LITTLE_GIRL",
+          "displayName": "Who is that Little Girl?",
+          "description": "Finish speaking to the Little Girl",
+          "unlocktime": 1798898291
+        },
+        {
+          "apiname": "SLICKEST_OF_SLEUTHS",
+          "displayName": "Slickest of Sleuths",
+          "description": "Complete the game 100%",
+          "unlocktime": 1798898658
+        },
+        {
+          "apiname": "DUE_DILLIGENCE",
+          "displayName": "Due Dilligence",
+          "description": "Full suspicion on the culprit, none on anyone else",
+          "unlocktime": 1798898801
+        },
+        {
+          "apiname": "NICE_HAT",
+          "displayName": "Nice Hat",
+          "description": "Complete the game",
+          "unlocktime": 1798899347
+        }
+      ],
+      "challenge_achievement_count": 9,
+      "has_started": true,
+      "is_complete": true,
+      "completed_at": 1798899347,
+      "completed_before_start": false,
+      "completed_after_deadline": false,
+      "meets_playtime": true,
+      "meets_review": true,
+      "is_winner": true
+    },
+    {
       "username": "MrOuiOui",
       "sg_username": "MrOuiOui",
       "steam_id": "76561197975099685",
@@ -1139,7 +1227,7 @@
       "review_recommendationid": null,
       "review_url": null,
       "playtime_total_minutes": 1,
-      "playtime_2weeks_minutes": 0,
+      "playtime_2weeks_minutes": 1,
       "baseline_playtime_minutes": 1,
       "playtime_challenge_minutes": 0,
       "achievements_total": 9,
@@ -1229,39 +1317,6 @@
       "steam_id": "76561198053065013",
       "avatar_url": "https://avatars.steamstatic.com/b5eae171031d9da84f7a3320ee1c73df6f0cbce1_medium.jpg",
       "profile_url": "https://steamcommunity.com/profiles/76561198053065013",
-      "is_guest": false,
-      "owned": true,
-      "stats_available": true,
-      "wrote_review": false,
-      "review_voted_up": null,
-      "review_timestamp": null,
-      "review_recommendationid": null,
-      "review_url": null,
-      "playtime_total_minutes": 0,
-      "playtime_2weeks_minutes": 0,
-      "baseline_playtime_minutes": 0,
-      "playtime_challenge_minutes": 0,
-      "achievements_total": 9,
-      "achievements_unlocked_total": 0,
-      "achievements_before_challenge": 0,
-      "achievements_since_baseline": 0,
-      "challenge_achievements": [],
-      "challenge_achievement_count": 0,
-      "has_started": false,
-      "is_complete": false,
-      "completed_at": null,
-      "completed_before_start": false,
-      "completed_after_deadline": false,
-      "meets_playtime": false,
-      "meets_review": false,
-      "is_winner": false
-    },
-    {
-      "username": "Patzl",
-      "sg_username": "Patzl",
-      "steam_id": "76561198079289651",
-      "avatar_url": "https://avatars.steamstatic.com/76df5e07be5a7739d68a033489bfa1bc0cfa9598_medium.jpg",
-      "profile_url": "https://steamcommunity.com/profiles/76561198079289651",
       "is_guest": false,
       "owned": true,
       "stats_available": true,
@@ -1494,8 +1549,8 @@
       "avatar_url": "https://avatars.steamstatic.com/4f6413d2b19dd9b8263e89ac18f3373d027ea521_medium.jpg",
       "profile_url": "https://steamcommunity.com/profiles/76561198359284432",
       "is_guest": false,
-      "owned": false,
-      "stats_available": false,
+      "owned": true,
+      "stats_available": true,
       "wrote_review": false,
       "review_voted_up": null,
       "review_timestamp": null,
@@ -2289,7 +2344,8 @@
     "BaconChizBurger",
     "FragolaPorpora",
     "Atro",
-    "DancingVaquinha"
+    "DancingVaquinha",
+    "Patzl"
   ],
   "goalAchievement": {
     "apiname": "NICE_HAT",
